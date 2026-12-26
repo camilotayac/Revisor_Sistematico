@@ -90,16 +90,36 @@
     "eric": 196
   },
   "completado_metadatos": {
-    "metodo": "cruce interno entre las 5 bases",
-    "doi_completados": 98,
-    "pmid_completados": 22,
-    "autores_completados": 3,
-    "document_type_completados": 363,
-    "language_completados": 364,
-    "abstract_completados": 90,
-    "link_completados": 22,
-    "abstract_faltantes_restantes": 17,
-    "doi_faltantes_restantes": 385
+    "metodo": "cruce interno entre las 5 bases + APIs públicas (PubMed E-utilities y OpenAlex)",
+    "cruce_interno": {
+      "doi_completados": 98,
+      "pmid_completados": 22,
+      "autores_completados": 3,
+      "document_type_completados": 363,
+      "language_completados": 364,
+      "abstract_completados": 90,
+      "link_completados": 22
+    },
+    "apis_publicas": {
+      "pubmed_pmids_consultados": 34,
+      "pubmed_abstract_completados": 7,
+      "pubmed_document_type_completados": 49,
+      "pubmed_language_completados": 49,
+      "openalex_dois_consultados": 228,
+      "openalex_abstract_completados": 1,
+      "openalex_document_type_completados": 214,
+      "openalex_language_completados": 218
+    },
+    "faltantes_restantes_en_900_unicos": {
+      "abstract": 9,
+      "doi": 355,
+      "source": 99,
+      "year": 6,
+      "authors": 4,
+      "document_type": 149,
+      "language": 259,
+      "link": 21
+    }
   },
   "deduplicacion": {
     "total_importados": 1351,
@@ -121,11 +141,11 @@
     "Los archivos de este ejemplo se guardaron en example/.",
     "Refinamiento Iteración 1→2 (Scopus >7.000 resultados, muestra piloto 100 artículos): se exigió rubric* en TITLE(...) y se eliminó la palabra suelta learning del Bloque 3.",
     "Cambios de Iteración 2 replicados en WoS, PubMed, ERIC, EBSCOhost y Google Scholar.",
-    "Se ejecutó el flujo ampliado (Source, Document Type, Abstract, Link) + completado interno entre bases + deduplicación + exportación a Excel: 1.351 importados, 90 resúmenes y 98 DOIs rescatados, 451 duplicados, 900 únicos en example/data/selected.csv."
+    "Se ejecutó el flujo ampliado (Source, Document Type, Abstract, Link) + completado interno entre bases + deduplicación + exportación a Excel: 1.351 importados, 90 resúmenes y 98 DOIs rescatados, 451 duplicados, 900 únicos en example/data/selected.csv.",
+    "Se ejecutó el completado con APIs públicas (PubMed E-utilities: 34 PMIDs; OpenAlex: 228 DOIs): solo quedan 9/900 resúmenes vacíos (99% de cobertura), Document Type faltantes 395→149 y Language 509→259."
   ],
   "pendientes": [
-    "Opcional: consultar APIs públicas (PubMed/Crossref/OpenAlex) para los 17 resúmenes y 385 DOIs aún vacíos",
     "Revisar y decidir sobre los 17 pares de duplicados dudosos",
-    "Continuar con criterios de inclusión/exclusión y cribado por título y resumen"
+    "Continuar con criterios de inclusión/exclusión y cribado por título y resumen sobre los 900 artículos únicos"
   ]
 }
