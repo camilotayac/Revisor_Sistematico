@@ -26,6 +26,7 @@ Repositorio para realizar revisiones sistemáticas de literatura apoyadas en la 
 - `skills/` — Skills locales del proyecto (una carpeta por skill).
 - `documentation/` — Guías metodológicas de referencia (`pdf/` para originales y `md/` para lectura en Markdown).
 - `templates/` — Plantillas limpias reutilizables (como `revision_template.xlsx`).
+- `csv/` — Archivos CSV crudos descargados de las búsquedas en cada base de datos.
 - `data/` — Tablas internas de trabajo en CSV UTF-8 (fáciles de leer por IA, Git y exportar a `.xlsx`).
 - `example/` — Ejemplo práctico de revisión (`estado.json`, `terminos_busqueda.md` y `formulas/`).
 - `estado.json` — Archivo de estado para retomar una revisión donde quedó (se crea al iniciar cada proyecto).

@@ -14,7 +14,9 @@ description: Importa y estandariza las exportaciones crudas de cada base de dato
 ## Al iniciar
 
 - Leer `estado.json` en la carpeta de trabajo del proyecto.
-- Identificar qué exportaciones crudas están disponibles (archivos CSV, RIS, BibTeX, XLSX o TXT dentro de la carpeta indicada por el investigador).
+- Verificar si existe la carpeta `csv/`; si **no existe**, crearla.
+- Guardar en `csv/` los archivos CSV crudos de la búsqueda que suba el investigador (sin sobrescribir exportaciones anteriores).
+- Identificar qué exportaciones crudas están disponibles dentro de `csv/` (o en formato RIS, BibTeX, XLSX o TXT si el investigador usó otro formato).
 - Crear la carpeta `data/` si no existe.
 
 ## Columnas estándar de `data/papers.csv`
