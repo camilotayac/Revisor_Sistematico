@@ -21,6 +21,7 @@ description: Importa y estandariza las exportaciones crudas de cada base de dato
 
 ## Metadatos recomendados al descargar los CSV
 
+- **Mostrar esta lista al investigador antes de que descargue los archivos** (para evitar exportaciones incompletas o demasiado pesadas).
 - **Esenciales:** `Title`, `Abstract`, `Authors`, `Year`, `DOI`, `PubMed ID` (si aplica) y `Language` / `Language of Original Document`.
 - **Opcionales útiles:** `Source title`, `Document Type` y `Link` / URL.
 - **No necesarios (para mantener el archivo liviano):** *References*, *Funding details* y *Affiliations* (salvo que se haga bibliometría).
