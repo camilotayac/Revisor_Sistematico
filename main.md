@@ -35,6 +35,8 @@ Orquestador principal del proyecto. Su única función es leer `estado.json` y d
   - Completa datos faltantes en `data/papers.csv` (primero cruce interno entre bases y luego APIs públicas: PubMed, Crossref, OpenAlex).
 - `deduplicar-articulos` → `skills/deduplicar-articulos/SKILL.md`
   - Marca duplicados en `data/papers.csv` (DOI, PMID y título normalizado) y genera `data/selected.csv`.
+- `cribado-titulo-resumen` → `skills/cribado-titulo-resumen/SKILL.md`
+  - Apoya el cribado por título y resumen en `data/selected.csv` con criterios aprobados, dejando la decisión final al investigador.
 - `exportar-excel` → `skills/exportar-excel/SKILL.md`
   - Exporta `data/*.csv` y los conteos de `estado.json` al `.xlsx` formateado usando `templates/revision_template.xlsx`.
 - *(Se irán agregando nuevas entradas aquí a medida que se creen más skills en `skills/`.)*
