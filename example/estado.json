@@ -88,10 +88,11 @@
     "Términos en inglés aprobados y guardados en example/terminos_busqueda.md.",
     "Se reemplazaron grad* y mark* por grade/grades/grading y mark/marks/marking para reducir ruido.",
     "Se agregaron las bases de datos de educación ERIC y EBSCOhost.",
-    "Los archivos de este ejemplo se guardaron en example/."
+    "Los archivos de este ejemplo se guardaron en example/.",
+    "Refinamiento Iteración 1→2 (Scopus >7.000 resultados, muestra piloto 100 artículos): se excluyó ruido fuera de educación y calificación automatizada con IA/LLM; se exigió rubric* en TITLE(...) y se eliminó la palabra suelta learning del Bloque 3."
   ],
   "pendientes": [
-    "Ejecutar búsquedas piloto y registrar número de resultados por base de datos",
-    "Verificar descriptores exactos en los tesauros de ERIC y EBSCOhost"
+    "Ejecutar la Iteración 2 en Scopus y reportar el nuevo conteo",
+    "Replicar los ajustes aprobados en WoS, PubMed, ERIC, EBSCO y Google Scholar"
   ]
 }

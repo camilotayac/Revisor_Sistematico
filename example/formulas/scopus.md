@@ -1,28 +1,22 @@
-# Fórmula de búsqueda — Scopus (Título y resumen)
+# Fórmula de búsqueda — Scopus (Iteración 2, refinada)
 
 - **Fecha:** 2026-12-26
 - **Tema:** uso de las rubricas para la calificación del aprendizaje de los estudiantes.
 - **Idioma de búsqueda:** inglés (`en`)
-- **Campo principal:** `TITLE-ABS` (solo título y resumen).
+- **Campos principales:** `TITLE(...)` para rúbricas + `TITLE-ABS(...)` para calificación/evaluación y aprendizaje de los estudiantes.
 
-## Opción 1 (recomendada): pegar en **Advanced document search**
-
-Clic en **Advanced document search >** y pegar en una sola línea:
+## Pegar en **Advanced document search >** (una sola línea)
 
 ```text
-TITLE-ABS((rubric* OR "scoring rubric" OR "grading rubric" OR "assessment rubric" OR "evaluation rubric" OR "analytic rubric" OR "holistic rubric" OR "rubric-based") AND (grade OR grades OR grading OR scor* OR mark OR marks OR marking OR assess* OR evaluat* OR "formative assessment" OR "summative assessment" OR "performance assessment" OR "self-assessment" OR "peer assessment") AND ("student learning" OR "learning outcomes" OR "learning gains" OR "student performance" OR "academic performance" OR "academic achievement" OR "student achievement" OR "student outcomes" OR learner* OR learning))
+TITLE(rubric* OR "scoring rubric" OR "grading rubric" OR "assessment rubric" OR "evaluation rubric" OR "analytic rubric" OR "holistic rubric" OR "rubric-based") AND TITLE-ABS(grade OR grades OR grading OR scor* OR mark OR marks OR marking OR assess* OR evaluat* OR "formative assessment" OR "summative assessment" OR "performance assessment" OR "self-assessment" OR "peer assessment") AND TITLE-ABS("student learning" OR "learning outcomes" OR "learning gains" OR "student performance" OR "academic performance" OR "academic achievement" OR "student achievement" OR "student outcomes" OR learner*)
 ```
 
-## Opción 2: pegar en la **caja básica** (*Documents*)
+## Historial de refinamiento
 
-Cambiar **Search within** a **Article title, Abstract** y pegar **sin** `TITLE-ABS(...)`:
-
-```text
-(rubric* OR "scoring rubric" OR "grading rubric" OR "assessment rubric" OR "evaluation rubric" OR "analytic rubric" OR "holistic rubric" OR "rubric-based") AND (grade OR grades OR grading OR scor* OR mark OR marks OR marking OR assess* OR evaluat* OR "formative assessment" OR "summative assessment" OR "performance assessment" OR "self-assessment" OR "peer assessment") AND ("student learning" OR "learning outcomes" OR "learning gains" OR "student performance" OR "academic performance" OR "academic achievement" OR "student achievement" OR "student outcomes" OR learner* OR learning)
-```
-
-## Notas para revisión del investigador
-
-- **Error común corregido:** si se pega `TITLE-ABS(...)` en la caja básica con *Search within: Article title, Abstract, Keywords*, Scopus la envuelve automáticamente como `TITLE-ABS-KEY(TITLE-ABS(...))` y devuelve **0 resultados**.
-- **Ajuste aplicado:** solo título y resumen (`TITLE-ABS`), sin `grad*` ni `mark*`.
-- **Pendiente de validar:** ejecutar la búsqueda piloto y anotar el número de resultados encontrados.
+- **Iteración 1:** `TITLE-ABS(...)` en los 3 bloques (con la palabra suelta `learning`) → **> 7.000 resultados**.
+  - Muestra piloto (100 artículos): 48/100 entraron solo por `learning` genérico (ruido de IA/medicina/ingeniería); solo 8/100 tenían `rubric*` en el título.
+- **Iteración 2 (actual):**
+  - Se conservan Grupo 3 (uso pedagógico de rúbricas) y Grupo 4 (diseño y validación psicométrica).
+  - Se **exige `rubric*` en el título** (`TITLE(...)`).
+  - Se **elimina la palabra suelta `learning`** del Bloque 3.
+- **Pendiente de validar:** ejecutar la Iteración 2 en Scopus y anotar el nuevo total de resultados.
