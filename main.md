@@ -23,6 +23,8 @@ Orquestador principal del proyecto. Su única función es leer `estado.json` y d
     - `skills/formula-wos/SKILL.md`
     - `skills/formula-pubmed/SKILL.md`
     - `skills/formula-google-scholar/SKILL.md`
+    - `skills/formula-eric/SKILL.md`
+    - `skills/formula-ebsco/SKILL.md`
 - *(Se irán agregando nuevas entradas aquí a medida que se creen más skills en `skills/`.)*
 
 ## Regla de enrutamiento

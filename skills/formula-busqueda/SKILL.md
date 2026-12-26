@@ -32,6 +32,8 @@ description: Coordina la construcción de la estrategia de búsqueda en inglés:
   - `"wos"` → `skills/formula-wos/SKILL.md`
   - `"pubmed"` → `skills/formula-pubmed/SKILL.md`
   - `"google-scholar"` → `skills/formula-google-scholar/SKILL.md`
+  - `"eric"` → `skills/formula-eric/SKILL.md`
+  - `"ebsco"` → `skills/formula-ebsco/SKILL.md`
 
 ## Al finalizar (o al pausar)
 

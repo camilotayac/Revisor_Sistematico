@@ -1,0 +1,97 @@
+{
+  "tema_investigacion": "uso de las rubricas para la calificación del aprendizaje de los estudiantes.",
+  "idioma_busqueda": "en",
+  "fase_actual": "formula-busqueda",
+  "paso_actual": "completado",
+  "marco": "bloques conceptuales libres",
+  "conceptos": [
+    {
+      "id": "rubrics",
+      "nombre": "Rúbricas",
+      "terminos_aprobados": [
+        "rubric*",
+        "\"scoring rubric\"",
+        "\"grading rubric\"",
+        "\"assessment rubric\"",
+        "\"evaluation rubric\"",
+        "\"analytic rubric\"",
+        "\"holistic rubric\"",
+        "\"rubric-based\""
+      ],
+      "mesh": []
+    },
+    {
+      "id": "grading_assessment",
+      "nombre": "Calificación / evaluación",
+      "terminos_aprobados": [
+        "grade",
+        "grades",
+        "grading",
+        "scor*",
+        "mark",
+        "marks",
+        "marking",
+        "assess*",
+        "evaluat*",
+        "\"formative assessment\"",
+        "\"summative assessment\"",
+        "\"performance assessment\"",
+        "\"self-assessment\"",
+        "\"peer assessment\""
+      ],
+      "mesh": [
+        "\"Educational Measurement\"[MeSH]"
+      ]
+    },
+    {
+      "id": "student_learning",
+      "nombre": "Aprendizaje de los estudiantes",
+      "terminos_aprobados": [
+        "\"student learning\"",
+        "\"learning outcomes\"",
+        "\"learning gains\"",
+        "\"student performance\"",
+        "\"academic performance\"",
+        "\"academic achievement\"",
+        "\"student achievement\"",
+        "\"student outcomes\"",
+        "learner*",
+        "learning"
+      ],
+      "mesh": [
+        "\"Learning\"[MeSH]",
+        "\"Students\"[MeSH]"
+      ]
+    }
+  ],
+  "bases_datos": [
+    "scopus",
+    "wos",
+    "pubmed",
+    "google-scholar",
+    "eric",
+    "ebsco"
+  ],
+  "formulas_generadas": [
+    "scopus",
+    "wos",
+    "pubmed",
+    "google-scholar",
+    "eric",
+    "ebsco"
+  ],
+  "decisiones": [
+    "Se eligió trabajar con bloques conceptuales libres (sin marco rígido).",
+    "Tema definido por el investigador.",
+    "Bloques aprobados: Rúbricas, Calificación/evaluación, Aprendizaje de los estudiantes.",
+    "Sin restricción por nivel educativo (todos los niveles).",
+    "Términos en inglés aprobados y guardados en example/terminos_busqueda.md.",
+    "Se reemplazaron grad* y mark* por grade/grades/grading y mark/marks/marking para reducir ruido.",
+    "Se agregaron las bases de datos de educación ERIC y EBSCOhost.",
+    "Los archivos de este ejemplo se guardaron en example/."
+  ],
+  "pendientes": [
+    "Ejecutar búsquedas piloto y registrar número de resultados por base de datos",
+    "Verificar descriptores exactos en los tesauros de ERIC y EBSCOhost"
+  ]
+}
