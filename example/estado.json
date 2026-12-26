@@ -3,7 +3,7 @@
   "idioma_busqueda": "en",
   "idioma_lectura": "es",
   "fase_actual": "calibracion-cribado",
-  "paso_actual": "0-de-87",
+  "paso_actual": "5-de-87",
   "marco": "bloques conceptuales libres",
   "carpeta_datos": "example/data/",
   "archivo_seguimiento": "example/revision_seguimiento.xlsx",
@@ -169,10 +169,12 @@
     "seed": 42,
     "protocolo": "a ciegas (investigador primero, luego comparación con IA)",
     "archivo": "example/data/calibracion_tyr.csv",
-    "evaluados": 2
+    "evaluados": 5,
+    "acuerdo_pct": 80.0,
+    "kappa": 0.545
   },
   "pendientes": [
-    "Completar revisión a ciegas de los 85 artículos restantes en example/data/calibracion_tyr.csv",
+    "Completar revisión a ciegas de los 82 artículos restantes en example/data/calibracion_tyr.csv",
     "Medir % de acuerdo y kappa de Cohen antes de cribar los 813 artículos restantes"
   ]
 }
