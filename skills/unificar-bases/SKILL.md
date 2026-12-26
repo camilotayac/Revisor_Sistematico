@@ -19,6 +19,12 @@ description: Importa y estandariza las exportaciones crudas de cada base de dato
 - Identificar qué exportaciones crudas están disponibles dentro de `csv/` (o en formato RIS, BibTeX, XLSX o TXT si el investigador usó otro formato).
 - Crear la carpeta `data/` si no existe.
 
+## Metadatos recomendados al descargar los CSV
+
+- **Esenciales:** `Title`, `Abstract`, `Authors`, `Year`, `DOI`, `PubMed ID` (si aplica) y `Language` / `Language of Original Document`.
+- **Opcionales útiles:** `Source title`, `Document Type` y `Link` / URL.
+- **No necesarios (para mantener el archivo liviano):** *References*, *Funding details* y *Affiliations* (salvo que se haga bibliometría).
+
 ## Columnas estándar de `data/papers.csv`
 
 - `Duplicate` — dejar vacío o en `0` (se completa en `deduplicar-articulos`).
