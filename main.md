@@ -1,0 +1,35 @@
+# main.md
+
+Orquestador principal del proyecto. Su única función es leer `estado.json` y dirigir el proceso a la skill que corresponda, sin hacer el trabajo de las skills.
+
+## Al iniciar
+
+- Buscar y leer `estado.json` en la carpeta de trabajo del proyecto.
+- Si `estado.json` **no existe**:
+  - Preguntar al investigador qué desea investigar.
+  - Crear `estado.json` con el estado inicial (`fase_actual`: `"formula-busqueda"`, `paso_actual`: `"definir-tema"`).
+  - Dirigir el proceso a `skills/formula-busqueda/SKILL.md`.
+- Si `estado.json` **existe**:
+  - Leer `fase_actual`, `paso_actual`, `decisiones` y `pendientes`.
+  - Mostrar al investigador un resumen corto de dónde va la revisión.
+  - Confirmar con el investigador si desea continuar en esa fase o cambiar de paso.
+
+## Mapa de skills
+
+- `formula-busqueda` → `skills/formula-busqueda/SKILL.md`
+  - Construir y refinar la fórmula de búsqueda booleana.
+- *(Se irán agregando nuevas filas aquí a medida que se creen más skills en `skills/`.)*
+
+## Regla de enrutamiento
+
+- Si `fase_actual` coincide con una skill del mapa, cargar y seguir las instrucciones de esa skill.
+- Si `fase_actual` no existe en el mapa, avisar al investigador y pedir confirmación antes de continuar.
+- Al terminar una skill (`paso_actual`: `"completado"`):
+  - Actualizar `estado.json`.
+  - Mostrar qué se completó y preguntar al investigador si aprueba avanzar a la siguiente fase.
+  - No pasar a otra skill sin decisión explícita del investigador.
+
+## Regla general
+
+- `main.md` solo coordina y dirige; cada tarea específica vive en su propia skill dentro de `skills/`.
+- La IA apoya en lo mecánico y ayuda a pensar, pero el investigador siempre decide.

@@ -22,5 +22,6 @@ Repositorio para realizar revisiones sistemáticas de literatura apoyadas en la 
 
 - `README.md` — Descripción general y principios del proyecto.
 - `AGENTS.md` — Reglas generales del proyecto y lineamientos para crear skills.
+- `main.md` — Orquestador principal: lee `estado.json` y dirige el proceso a la skill correspondiente.
 - `skills/` — Skills locales del proyecto (una carpeta por skill).
 - `estado.json` — Archivo de estado para retomar la revisión donde quedó (se crea al iniciar).

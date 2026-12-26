@@ -4,6 +4,7 @@ Todo lo que se cree en este proyecto vive dentro de este repositorio (`camilotay
 
 ## Estructura de carpetas
 
+- `main.md` — Orquestador principal que lee `estado.json` y dirige el proceso hacia la skill correspondiente.
 - `skills/` — Carpeta donde viven todas las skills del proyecto (una subcarpeta por skill con su `SKILL.md`).
 - `estado.json` — Archivo de estado que indica qué se investiga, en qué paso va la revisión y qué decisiones tomó el investigador.
 
