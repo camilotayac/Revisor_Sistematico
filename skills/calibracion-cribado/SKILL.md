@@ -34,7 +34,13 @@ description: Calcula una muestra aleatoria estadísticamente significativa (n) d
   - **Rechazar (`No` + código `E1..E6`)**
   - Nota corta opcional (útil para afinar el criterio en casos frontera).
 - Guardar `decision_investigador`, `razon_investigador` y `nota_investigador` en `data/calibracion_tyr.csv` (y sincronizar `Yes`/`No` en `data/selected.csv`).
-- **Después** de registrar la decisión humana, guardar y mostrar la evaluación de la IA (`propuesta_ia`, `razon_ia`, `coincide`) y comentar cualquier desacuerdo para afinar el contexto.
+- **Después** de registrar la decisión humana, guardar y mostrar la evaluación de la IA (`propuesta_ia`, `razon_ia`, `coincide`).
+- **Si hay desacuerdo (`coincide = No`), NO avanzar todavía al siguiente artículo:** mostrar inmediatamente un menú de opciones múltiples para resolverlo:
+  - **La IA tiene razón** (actualizar la decisión del investigador y la razón).
+  - **El investigador tiene la razón** (mantener la decisión humana y anotar el criterio aprendido).
+  - **Ajustar o agregar un criterio / parámetro** (`I1..` o `E1..` en `criterios_elegibilidad.md` y `estado.json`).
+  - **Marcar como dudoso** para revisarlo en texto completo.
+- Actualizar `data/calibracion_tyr.csv` y `data/selected.csv` con la resolución aprobada antes de pasar al siguiente artículo.
 
 ## Medición de confianza
 
