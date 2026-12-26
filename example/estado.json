@@ -89,10 +89,15 @@
     "Se reemplazaron grad* y mark* por grade/grades/grading y mark/marks/marking para reducir ruido.",
     "Se agregaron las bases de datos de educación ERIC y EBSCOhost.",
     "Los archivos de este ejemplo se guardaron en example/.",
-    "Refinamiento Iteración 1→2 (Scopus >7.000 resultados, muestra piloto 100 artículos): se excluyó ruido fuera de educación y calificación automatizada con IA/LLM; se exigió rubric* en TITLE(...) y se eliminó la palabra suelta learning del Bloque 3."
+    "Refinamiento Iteración 1→2 (Scopus >7.000 resultados, muestra piloto 100 artículos): se excluyó ruido fuera de educación y calificación automatizada con IA/LLM; se exigió rubric* en TITLE(...) y se eliminó la palabra suelta learning del Bloque 3.",
+    "Scopus Iteración 2 devolvió 592 resultados (100/100 con rubric* en título) — APROBADA por el investigador.",
+    "Cambios de Iteración 2 replicados en WoS, PubMed, ERIC, EBSCOhost y Google Scholar."
   ],
+  "conteos_bases": {
+    "scopus": 592
+  },
   "pendientes": [
-    "Ejecutar la Iteración 2 en Scopus y reportar el nuevo conteo",
-    "Replicar los ajustes aprobados en WoS, PubMed, ERIC, EBSCO y Google Scholar"
+    "Exportar los 592 registros de Scopus (CSV) y las exportaciones de las demás bases elegidas",
+    "Ejecutar unificar-bases → deduplicar-articulos → exportar-excel"
   ]
 }

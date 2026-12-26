@@ -1,9 +1,10 @@
-# Fórmula de búsqueda — Scopus (Iteración 2, refinada)
+# Fórmula de búsqueda — Scopus (Iteración 2, APROBADA)
 
 - **Fecha:** 2026-12-26
 - **Tema:** uso de las rubricas para la calificación del aprendizaje de los estudiantes.
 - **Idioma de búsqueda:** inglés (`en`)
 - **Campos principales:** `TITLE(...)` para rúbricas + `TITLE-ABS(...)` para calificación/evaluación y aprendizaje de los estudiantes.
+- **Resultados obtenidos:** **592** (aprobado por el investigador).
 
 ## Pegar en **Advanced document search >** (una sola línea)
 
@@ -14,9 +15,5 @@ TITLE(rubric* OR "scoring rubric" OR "grading rubric" OR "assessment rubric" OR 
 ## Historial de refinamiento
 
 - **Iteración 1:** `TITLE-ABS(...)` en los 3 bloques (con la palabra suelta `learning`) → **> 7.000 resultados**.
-  - Muestra piloto (100 artículos): 48/100 entraron solo por `learning` genérico (ruido de IA/medicina/ingeniería); solo 8/100 tenían `rubric*` en el título.
-- **Iteración 2 (actual):**
-  - Se conservan Grupo 3 (uso pedagógico de rúbricas) y Grupo 4 (diseño y validación psicométrica).
-  - Se **exige `rubric*` en el título** (`TITLE(...)`).
-  - Se **elimina la palabra suelta `learning`** del Bloque 3.
-- **Pendiente de validar:** ejecutar la Iteración 2 en Scopus y anotar el nuevo total de resultados.
+- **Iteración 2 (APROBADA):** `TITLE(...)` para rúbricas y eliminación de `learning` suelto en Bloque 3 → **592 resultados**.
+- **Siguiente paso:** exportar los 592 resultados en CSV y unirlos con las demás bases en `unificar-bases`.
