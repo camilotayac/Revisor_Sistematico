@@ -32,87 +32,105 @@ Repositorio para realizar revisiones sistemáticas de literatura apoyadas en la 
 - `example/` — Ejemplo práctico de revisión (`estado.json`, `terminos_busqueda.md` y `formulas/`).
 - `estado.json` — Archivo de estado para retomar una revisión donde quedó (se crea al iniciar cada proyecto).
 
-## Flujo de skills
+## Flujo de skills (19 skills)
 
 ```text
-+-------------------------------------------------------------------+
-|  AGENTS.md  (reglas generales: 1 skill = 1 tarea, opciones        |
-|  múltiples, solo título y resumen, leer siempre .md de PRISMA)    |
-+---------------------------------+---------------------------------+
-                                  |
-                                  v
-+-------------------------------------------------------------------+
-|  main.md  (orquestador / cerebro operativo)                       |
-|  Lee estado.json  <---------->  estado.json (memoria y progreso)  |
-+---------------------------------+---------------------------------+
-                                  |
-   +------------------------------+------------------------------+
-   |                              |                              |
-   v                              |                              v
-[1. BUSQUEDA]                     |                    [REFERENCIA PRISMA]
-+-----------------------+         |                    documentation/md/
-| formula-busqueda      |         |                    bmj.n71.full.md
-+-----------+-----------+         |
-            |                     |
-            v                     |
-+-----------------------+         |
-| terminos-busqueda     |         |
-| (sinonimos/siglas EN) |         |
-+-----------+-----------+         |
-            |                     |
-            v                     |
-  +---------+---------+-----------+---------+-----------+---------+
-  |         |         |           |         |           |         |
-  v         v         v           v         v           v         |
-formula- formula- formula-    formula-  formula-   formula-       |
- scopus    wos     pubmed       eric     ebsco   google-scholar   |
-  |         |         |           |         |           |         |
-  +---------+---------+-----------+---------+-----------+         |
-            |                                                     |
-            v                                                     |
-+-----------------------+   (si hay mucho ruido,                  |
-| refinar-busqueda      |---- ajusta formula y                    |
-| (piloto ~100 en CSV,  |<--- vuelve a probar)                    |
-|  solo titulo/resumen) |                                         |
-+-----------+-----------+                                         |
-            |                                                     |
-            v                                                     |
-[2. ORGANIZACION Y LIMPIEZA]                                      |
-+-----------------------+                                         |
-| seguimiento-excel     |  (crea estructura data/*.csv)           |
-+-----------+-----------+                                         |
-            |                                                     |
-            v                                                     |
-+-----------------------+                                         |
-| unificar-bases        |  (crea/usa csv/ -> une en data/papers.csv
-| (incluye revista,     |   con metadatos recomendados)           |
-|  resumen, tipo, link) |                                         |
-+-----------+-----------+                                         |
-            |                                                     |
-            v                                                     |
-+-----------------------+                                         |
-| completar-metadatos   |  (1. cruce interno entre bases          |
-| (rellena vacios)      |   2. APIs: PubMed, Crossref, OpenAlex)  |
-+-----------+-----------+                                         |
-            |                                                     |
-            v                                                     |
-+-----------------------+                                         |
-| deduplicar-articulos  |  (DOI, PMID, titulo normalizado;        |
-| (no borra filas;      |   casos dudosos -> decision humana)     |
-|  saca data/selected.csv)                                        |
-+-----------+-----------+                                         |
-            |                                                     |
-            v                                                     |
-[3. CRIBADO]                                                      |
-+-----------------------+                                         |
-| cribado-titulo-resumen|  (lotes 10-25, propone Incluir/Excluir/ |
-| (decision humana)     |   Dudoso -> escribe en data/selected.csv|
-+-----------+-----------+                                         |
-            |                                                     |
-            v                                                     |
-[EXPORTACION (en cualquier momento)]                              |
-+-----------------------+                                         |
-| exportar-excel        |  (data/*.csv + templates/revision_      |
-|                       |   template.xlsx -> .xlsx formateado)    |
-+-----------------------+
++-----------------------------------------------------------------------+
+|  AGENTS.md  (reglas: 1 skill = 1 tarea, opciones multiples, solo      |
+|  titulo/resumen por defecto, leer siempre el .md de PRISMA)           |
++-----------------------------------+-----------------------------------+
+                                    |
+                                    v
++-----------------------------------------------------------------------+
+|  main.md  (orquestador / cerebro operativo)                           |
+|  Lee estado.json  <------------>  estado.json (memoria y progreso)    |
++-----------------------------------+-----------------------------------+
+                                    |
+   +--------------------------------+--------------------------------+
+   |                                |                                |
+   v                                |                                v
+[1. BUSQUEDA (9 skills)]            |                      [REFERENCIA PRISMA]
++-----------------------+           |                      documentation/md/
+| formula-busqueda      |           |                      bmj.n71.full.md
++-----------+-----------+           |
+            |                       |
+            v                       |
++-----------------------+           |
+| terminos-busqueda     |           |
+| (sinonimos/siglas EN) |           |
++-----------+-----------+           |
+            |                       |
+            v                       |
+  +---------+---------+-------------+---------+-----------+---------+
+  |         |         |             |         |           |         |
+  v         v         v             v         v           v         |
+formula- formula- formula-      formula-  formula-   formula-       |
+ scopus    wos     pubmed         eric     ebsco   google-scholar   |
+  |         |         |             |         |           |         |
+  +---------+---------+-------------+---------+-----------+         |
+            |                                                       |
+            v                                                       |
++-----------------------+   (si hay mucho ruido,                    |
+| refinar-busqueda      |---- ajusta formula y                      |
+| (piloto ~100 en CSV,  |<--- vuelve a probar)                      |
+|  solo titulo/resumen) |                                           |
++-----------+-----------+                                           |
+            |                                                       |
+            v                                                       |
+[2. ORGANIZACION Y LIMPIEZA (4 skills)]                             |
++-----------------------+                                           |
+| seguimiento-excel     |  (crea estructura data/*.csv)             |
++-----------+-----------+                                           |
+            |                                                       |
+            v                                                       |
++-----------------------+                                           |
+| unificar-bases        |  (unificar.py: csv/ -> data/papers.csv    |
+| (revista, tipo, link) |   + muestra metadatos recomendados)       |
++-----------+-----------+                                           |
+            |                                                       |
+            v                                                       |
++-----------------------+                                           |
+| completar-metadatos   |  (completar.py: 1. cruce interno          |
+| (rellena vacios)      |   2. APIs: PubMed y OpenAlex)             |
++-----------+-----------+                                           |
+            |                                                       |
+            v                                                       |
++-----------------------+                                           |
+| deduplicar-articulos  |  (deduplicar.py: DOI, PMID, titulo norm.; |
+| (no borra filas)      |   dudosos -> humano; data/selected.csv)   |
++-----------+-----------+                                           |
+            |                                                       |
+            v                                                       |
+[3. ELEGIBILIDAD Y CRIBADO (4 skills)]                              |
++-----------------------+                                           |
+| criterios-elegibilidad|  (perfil real de selected.csv +           |
+| (I1..I4 y E1..E6)     |   preguntas de opcion multiple)           |
++-----------+-----------+                                           |
+            |                                                       |
+            v                                                       |
++-----------------------+     +-------------------------+           |
+| calibracion-cribado   |<--->| traduccion-cientifica   |           |
+| (muestra aleatoria n, |     | (EN->ES tecnica y fiel, |           |
+|  a ciegas, % y kappa) |     |  sin alucinar)          |           |
++-----------+-----------+     +-------------------------+           |
+            |                                                       |
+            v                                                       |
++-----------------------+                                           |
+| cribado-titulo-resumen|  (usa reglas calibradas; separa dudosos   |
+| (decision humana)     |   para revision del investigador)         |
++-----------+-----------+                                           |
+            |                                                       |
+            v                                                       |
+[4. RECUPERACION (1 skill)]                                         |
++----------------------------+                                      |
+| recuperacion-texto-completo| (gestionar_pdfs.py: ID numerico,     |
+| (PDF/<ID>.pdf + validacion)|  OA OpenAlex/Unpaywall/PMC/ERIC)     |
++-----------+----------------+                                      |
+            |                                                       |
+            v                                                       |
+[EXPORTACION (1 skill, en cualquier momento)]                       |
++-----------------------+                                           |
+| exportar-excel        |  (exportar.py: data/*.csv + template      |
+|                       |   -> revision_seguimiento.xlsx)           |
++-----------------------+                                           |
 ```
