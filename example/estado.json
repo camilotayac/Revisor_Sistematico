@@ -3,7 +3,7 @@
   "idioma_busqueda": "en",
   "idioma_lectura": "es",
   "fase_actual": "cribado-titulo-resumen",
-  "paso_actual": "revisar-28-dudosos",
+  "paso_actual": "completado",
   "marco": "bloques conceptuales libres",
   "carpeta_datos": "example/data/",
   "archivo_seguimiento": "example/revision_seguimiento.xlsx",
@@ -176,16 +176,17 @@
   },
   "cribado_tyr": {
     "total_evaluados": 900,
-    "incluidos_yes": 579,
-    "excluidos_no": 293,
-    "dudosos_revision_humana": 28,
-    "razones_exclusion_auto": {
+    "incluidos_yes": 589,
+    "excluidos_no": 311,
+    "dudosos_revision_humana": 0,
+    "razones_exclusion_total": {
       "E1": 9,
-      "E2": 79,
-      "E3": 9,
-      "E4": 22,
-      "E5": 7,
-      "E6": 158
+      "E2": 82,
+      "E3": 11,
+      "E4": 28,
+      "E4; E5": 1,
+      "E5": 20,
+      "E6": 160
     },
     "calibrados_humano": {
       "Yes": 16,
@@ -193,7 +194,7 @@
     }
   },
   "pendientes": [
-    "Revisar y decidir los 28 casos marcados como Dudoso en example/data/selected.csv",
-    "Iniciar recuperación de texto completo (Recovery) para los incluidos"
+    "Iniciar recuperación de texto completo (Recovery) para los 589 artículos incluidos",
+    "Evaluar elegibilidad/riesgo de sesgo (Sesgo) y extracción de datos (Reading)"
   ]
 }
