@@ -2,6 +2,11 @@
 
 Todo lo que se cree en este proyecto vive dentro de este repositorio (`camilotayac/Revisor_Sistematico`). No se usa configuración global.
 
+## Estructura de carpetas
+
+- `skills/` — Carpeta donde viven todas las skills del proyecto (una subcarpeta por skill con su `SKILL.md`).
+- `estado.json` — Archivo de estado que indica qué se investiga, en qué paso va la revisión y qué decisiones tomó el investigador.
+
 ## Creación de skills
 
 - Cada skill realiza una sola tarea.
@@ -10,3 +15,4 @@ Todo lo que se cree en este proyecto vive dentro de este repositorio (`camilotay
 - Escribir las instrucciones en forma de listas sencillas.
 - Trabajar como en código limpio: cada responsabilidad en su propio archivo, para saber exactamente dónde modificar si algo falla.
 - Usar redacción clara y sencilla para que sea fácil de leer y modificar.
+- Mantener la capacidad de decisión en el investigador: la IA apoya en tareas mecánicas y propone opciones, pero no decide por el usuario.

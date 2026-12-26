@@ -12,6 +12,7 @@ Repositorio para realizar revisiones sistemáticas de literatura apoyadas en la 
 
 - Todo el proyecto vive dentro de este repositorio; no se usa configuración global.
 - Las reglas generales del agente están en [`AGENTS.md`](AGENTS.md).
+- El progreso y las decisiones de la revisión se guardan en `estado.json`.
 - Cada skill se diseña con enfoque de código limpio:
   - Una skill realiza una sola tarea.
   - Si hace dos o más tareas, se subdivide en otra skill.
@@ -21,4 +22,5 @@ Repositorio para realizar revisiones sistemáticas de literatura apoyadas en la 
 
 - `README.md` — Descripción general y principios del proyecto.
 - `AGENTS.md` — Reglas generales del proyecto y lineamientos para crear skills.
-- `.agents/skills/` — Skills locales del proyecto (se irán agregando aquí).
+- `skills/` — Skills locales del proyecto (una carpeta por skill).
+- `estado.json` — Archivo de estado para retomar la revisión donde quedó (se crea al iniciar).
