@@ -36,3 +36,8 @@ Todo lo que se cree en este proyecto vive dentro de este repositorio (`camilotay
 - Toda interacción con el investigador debe hacerse mediante una pregunta con opciones múltiples de respuesta.
 - Incluir siempre la opción de escribir una respuesta personalizada si el investigador quiere proponer algo distinto.
 - Presentar las opciones de forma clara y sencilla para facilitar la toma de decisión.
+
+## Búsqueda bibliográfica
+
+- Por defecto, las fórmulas de búsqueda se restringen a **título y resumen** (`TITLE-ABS` en Scopus, `TI`/`AB` en WoS y EBSCO, `[tiab]` en PubMed, `title:`/`abstract:` en ERIC).
+- En Google Scholar no existe filtro de título y resumen; usar `intitle:` o documentar que busca en texto completo.
