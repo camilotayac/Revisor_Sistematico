@@ -1,9 +1,11 @@
 {
   "tema_investigacion": "uso de las rubricas para la calificación del aprendizaje de los estudiantes.",
   "idioma_busqueda": "en",
-  "fase_actual": "formula-busqueda",
+  "fase_actual": "exportar-excel",
   "paso_actual": "completado",
   "marco": "bloques conceptuales libres",
+  "carpeta_datos": "example/data/",
+  "archivo_seguimiento": "example/revision_seguimiento.xlsx",
   "conceptos": [
     {
       "id": "rubrics",
@@ -80,6 +82,22 @@
     "eric",
     "ebsco"
   ],
+  "conteos_bases": {
+    "scopus_pendiente": 592,
+    "wos": 301,
+    "pubmed": 92,
+    "google-scholar": 166,
+    "eric": 196
+  },
+  "deduplicacion": {
+    "total_importados": 755,
+    "duplicados_doi": 67,
+    "duplicados_pmid": 3,
+    "duplicados_titulo": 68,
+    "total_duplicados": 138,
+    "unicos_selected": 617,
+    "casos_dudosos": 8
+  },
   "decisiones": [
     "Se eligió trabajar con bloques conceptuales libres (sin marco rígido).",
     "Tema definido por el investigador.",
@@ -89,15 +107,14 @@
     "Se reemplazaron grad* y mark* por grade/grades/grading y mark/marks/marking para reducir ruido.",
     "Se agregaron las bases de datos de educación ERIC y EBSCOhost.",
     "Los archivos de este ejemplo se guardaron en example/.",
-    "Refinamiento Iteración 1→2 (Scopus >7.000 resultados, muestra piloto 100 artículos): se excluyó ruido fuera de educación y calificación automatizada con IA/LLM; se exigió rubric* en TITLE(...) y se eliminó la palabra suelta learning del Bloque 3.",
-    "Scopus Iteración 2 devolvió 592 resultados (100/100 con rubric* en título) — APROBADA por el investigador.",
-    "Cambios de Iteración 2 replicados en WoS, PubMed, ERIC, EBSCOhost y Google Scholar."
+    "Refinamiento Iteración 1→2 (Scopus >7.000 resultados, muestra piloto 100 artículos): se exigió rubric* en TITLE(...) y se eliminó la palabra suelta learning del Bloque 3.",
+    "Scopus Iteración 2 devolvió 592 resultados — APROBADA por el investigador.",
+    "Cambios de Iteración 2 replicados en WoS, PubMed, ERIC, EBSCOhost y Google Scholar.",
+    "Se guardaron 4 archivos crudos en example/csv/ (google.csv, pubmed.csv, eric.nbib, wos.txt) y se ejecutó unificar-bases → deduplicar-articulos → exportar-excel (755 importados, 138 duplicados, 617 únicos)."
   ],
-  "conteos_bases": {
-    "scopus": 592
-  },
   "pendientes": [
-    "Exportar los 592 registros de Scopus (CSV) y las exportaciones de las demás bases elegidas",
-    "Ejecutar unificar-bases → deduplicar-articulos → exportar-excel"
+    "Subir el CSV completo de Scopus (592 resultados) si se desea incluirlo en esta prueba",
+    "Decidir sobre los 8 pares de duplicados dudosos",
+    "Opcional: exportar PubMed en formato PubMed (.nbib) si se requieren los resúmenes para el cribado"
   ]
 }
