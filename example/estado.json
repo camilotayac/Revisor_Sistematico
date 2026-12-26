@@ -3,7 +3,7 @@
   "idioma_busqueda": "en",
   "idioma_lectura": "es",
   "fase_actual": "calibracion-cribado",
-  "paso_actual": "20-de-87",
+  "paso_actual": "25-de-87",
   "marco": "bloques conceptuales libres",
   "carpeta_datos": "example/data/",
   "archivo_seguimiento": "example/revision_seguimiento.xlsx",
@@ -169,12 +169,12 @@
     "seed": 42,
     "protocolo": "a ciegas (investigador primero, luego comparación con IA)",
     "archivo": "example/data/calibracion_tyr.csv",
-    "evaluados": 20,
-    "acuerdo_pct": 90.0,
-    "kappa": 0.794
+    "evaluados": 25,
+    "acuerdo_pct": 92.0,
+    "kappa": 0.834
   },
   "pendientes": [
-    "Completar revisión a ciegas de los 67 artículos restantes en example/data/calibracion_tyr.csv (o aprobar la calibración con κ = 0.794)",
+    "Completar revisión a ciegas de los 62 artículos restantes en example/data/calibracion_tyr.csv (o aprobar la calibración con κ = 0.834 — casi perfecto)",
     "Cribar los artículos restantes en example/data/selected.csv"
   ]
 }
