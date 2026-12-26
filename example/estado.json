@@ -2,8 +2,8 @@
   "tema_investigacion": "uso de las rubricas para la calificación del aprendizaje de los estudiantes.",
   "idioma_busqueda": "en",
   "idioma_lectura": "es",
-  "fase_actual": "calibracion-cribado",
-  "paso_actual": "25-de-87",
+  "fase_actual": "cribado-titulo-resumen",
+  "paso_actual": "revisar-28-dudosos",
   "marco": "bloques conceptuales libres",
   "carpeta_datos": "example/data/",
   "archivo_seguimiento": "example/revision_seguimiento.xlsx",
@@ -171,10 +171,29 @@
     "archivo": "example/data/calibracion_tyr.csv",
     "evaluados": 25,
     "acuerdo_pct": 92.0,
-    "kappa": 0.834
+    "kappa": 0.834,
+    "aprobada": true
+  },
+  "cribado_tyr": {
+    "total_evaluados": 900,
+    "incluidos_yes": 579,
+    "excluidos_no": 293,
+    "dudosos_revision_humana": 28,
+    "razones_exclusion_auto": {
+      "E1": 9,
+      "E2": 79,
+      "E3": 9,
+      "E4": 22,
+      "E5": 7,
+      "E6": 158
+    },
+    "calibrados_humano": {
+      "Yes": 16,
+      "No": 9
+    }
   },
   "pendientes": [
-    "Completar revisión a ciegas de los 62 artículos restantes en example/data/calibracion_tyr.csv (o aprobar la calibración con κ = 0.834 — casi perfecto)",
-    "Cribar los artículos restantes en example/data/selected.csv"
+    "Revisar y decidir los 28 casos marcados como Dudoso en example/data/selected.csv",
+    "Iniciar recuperación de texto completo (Recovery) para los incluidos"
   ]
 }
