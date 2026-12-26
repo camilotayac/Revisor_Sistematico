@@ -21,3 +21,9 @@ Todo lo que se cree en este proyecto vive dentro de este repositorio (`camilotay
 - Trabajar como en código limpio: cada responsabilidad en su propio archivo, para saber exactamente dónde modificar si algo falla.
 - Usar redacción clara y sencilla para que sea fácil de leer y modificar.
 - Mantener la capacidad de decisión en el investigador: la IA apoya en tareas mecánicas y propone opciones, pero no decide por el usuario.
+
+## Interacción con el usuario
+
+- Toda interacción con el investigador debe hacerse mediante una pregunta con opciones múltiples de respuesta.
+- Incluir siempre la opción de escribir una respuesta personalizada si el investigador quiere proponer algo distinto.
+- Presentar las opciones de forma clara y sencilla para facilitar la toma de decisión.
