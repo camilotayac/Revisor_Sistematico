@@ -17,8 +17,12 @@ Orquestador principal del proyecto. Su única función es leer `estado.json` y d
 ## Mapa de skills
 
 - `formula-busqueda` → `skills/formula-busqueda/SKILL.md`
-  - Construir y refinar la fórmula de búsqueda booleana.
-- *(Se irán agregando nuevas filas aquí a medida que se creen más skills en `skills/`.)*
+  - Define conceptos, sinónimos y bases de datos, y llama a:
+    - `skills/formula-scopus/SKILL.md`
+    - `skills/formula-wos/SKILL.md`
+    - `skills/formula-pubmed/SKILL.md`
+    - `skills/formula-google-scholar/SKILL.md`
+- *(Se irán agregando nuevas entradas aquí a medida que se creen más skills en `skills/`.)*
 
 ## Regla de enrutamiento
 
