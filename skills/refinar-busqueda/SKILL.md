@@ -15,7 +15,8 @@ description: Analiza una muestra piloto (~100 artículos exportados de una base 
 - Leer `estado.json` y tomar `tema_investigacion`, `conceptos` y la base usada como piloto (ej. `Scopus`).
 - Pedir al investigador:
   - El **número total de resultados** que arrojó la base piloto.
-  - Un archivo de **muestra piloto** (ej. los primeros 100 artículos exportados en CSV/RIS/XLSX con título y resumen).
+  - Un archivo de **muestra piloto** (ej. los primeros 100 artículos exportados en CSV/RIS/XLSX).
+  - **Recomendación:** exportar **solo título y resumen** para que el archivo sea ligero, rápido de leer y se enfoque en el contenido clave.
 
 ## Qué analizar en la muestra piloto
 
