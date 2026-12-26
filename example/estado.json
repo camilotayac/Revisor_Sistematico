@@ -89,13 +89,25 @@
     "google-scholar": 166,
     "eric": 196
   },
+  "completado_metadatos": {
+    "metodo": "cruce interno entre las 5 bases",
+    "doi_completados": 98,
+    "pmid_completados": 22,
+    "autores_completados": 3,
+    "document_type_completados": 363,
+    "language_completados": 364,
+    "abstract_completados": 90,
+    "link_completados": 22,
+    "abstract_faltantes_restantes": 17,
+    "doi_faltantes_restantes": 385
+  },
   "deduplicacion": {
     "total_importados": 1351,
-    "duplicados_doi": 320,
+    "duplicados_doi": 418,
     "duplicados_pmid": 9,
-    "duplicados_titulo": 120,
-    "total_duplicados": 449,
-    "unicos_selected": 902,
+    "duplicados_titulo": 24,
+    "total_duplicados": 451,
+    "unicos_selected": 900,
     "casos_dudosos": 17
   },
   "decisiones": [
@@ -109,11 +121,11 @@
     "Los archivos de este ejemplo se guardaron en example/.",
     "Refinamiento Iteración 1→2 (Scopus >7.000 resultados, muestra piloto 100 artículos): se exigió rubric* en TITLE(...) y se eliminó la palabra suelta learning del Bloque 3.",
     "Cambios de Iteración 2 replicados en WoS, PubMed, ERIC, EBSCOhost y Google Scholar.",
-    "Se integraron las 5 bases en example/csv/ (scopus.csv, wos.txt, pubmed.csv, eric.nbib, google.csv): 1.351 importados, 449 duplicados, 902 únicos en example/data/selected.csv y exportados a example/revision_seguimiento.xlsx."
+    "Se ejecutó el flujo ampliado (Source, Document Type, Abstract, Link) + completado interno entre bases + deduplicación + exportación a Excel: 1.351 importados, 90 resúmenes y 98 DOIs rescatados, 451 duplicados, 900 únicos en example/data/selected.csv."
   ],
   "pendientes": [
+    "Opcional: consultar APIs públicas (PubMed/Crossref/OpenAlex) para los 17 resúmenes y 385 DOIs aún vacíos",
     "Revisar y decidir sobre los 17 pares de duplicados dudosos",
-    "Opcional: exportar PubMed en formato .nbib si se requieren los resúmenes para el cribado",
     "Continuar con criterios de inclusión/exclusión y cribado por título y resumen"
   ]
 }
