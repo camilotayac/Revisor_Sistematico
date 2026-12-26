@@ -26,11 +26,13 @@ Orquestador principal del proyecto. Su única función es leer `estado.json` y d
     - `skills/formula-eric/SKILL.md`
     - `skills/formula-ebsco/SKILL.md`
 - `seguimiento-excel` → `skills/seguimiento-excel/SKILL.md`
-  - Crea una copia limpia de `templates/revision_template.xlsx` para la revisión actual.
+  - Inicializa las tablas internas de trabajo en `data/*.csv` (UTF-8).
 - `unificar-bases` → `skills/unificar-bases/SKILL.md`
-  - Importa y estandariza las exportaciones crudas hacia la hoja `Papers`.
+  - Importa y estandariza las exportaciones crudas hacia `data/papers.csv`.
 - `deduplicar-articulos` → `skills/deduplicar-articulos/SKILL.md`
-  - Marca duplicados en `Papers` (DOI, PMID y título normalizado) y prepara `Selected`.
+  - Marca duplicados en `data/papers.csv` (DOI, PMID y título normalizado) y genera `data/selected.csv`.
+- `exportar-excel` → `skills/exportar-excel/SKILL.md`
+  - Exporta `data/*.csv` y los conteos de `estado.json` al `.xlsx` formateado usando `templates/revision_template.xlsx`.
 - *(Se irán agregando nuevas entradas aquí a medida que se creen más skills en `skills/`.)*
 
 ## Regla de enrutamiento

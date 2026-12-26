@@ -1,22 +1,23 @@
 ---
 name: unificar-bases
-description: Importa y estandariza las exportaciones crudas de cada base de datos (Scopus, WoS, PubMed, Google Scholar/PoP, ERIC, EBSCO) dentro de la hoja Papers del Excel de seguimiento.
+description: Importa y estandariza las exportaciones crudas de cada base de datos (Scopus, WoS, PubMed, Google Scholar/PoP, ERIC, EBSCO) en data/papers.csv (UTF-8).
 ---
 
 # unificar-bases
 
 ## Tarea única
 
-- Estandarizar y unir los registros exportados de las distintas bases de datos en la hoja `Papers` del archivo de seguimiento.
+- Estandarizar y unir los registros exportados de las distintas bases de datos en el archivo `data/papers.csv` (UTF-8).
 - No elimina ni marca duplicados; eso lo hace `skills/deduplicar-articulos/SKILL.md`.
+- No genera el `.xlsx`; eso lo hace `skills/exportar-excel/SKILL.md`.
 
 ## Al iniciar
 
-- Leer `estado.json` y ubicar `archivo_seguimiento`.
-- Si no existe `archivo_seguimiento`, detenerse y llamar a `skills/seguimiento-excel/SKILL.md`.
-- Identificar qué exportaciones crudas están disponibles (archivos CSV/RIS/XLSX/TXT o datos pegados en las hojas `scopus`, `wos`, `pubmed`, `google_scholar`, `eric`, `ebsco`).
+- Leer `estado.json` en la carpeta de trabajo del proyecto.
+- Identificar qué exportaciones crudas están disponibles (archivos CSV, RIS, BibTeX, XLSX o TXT dentro de la carpeta indicada por el investigador).
+- Crear la carpeta `data/` si no existe.
 
-## Mapeo estándar hacia la hoja `Papers`
+## Columnas estándar de `data/papers.csv`
 
 - `Duplicate` — dejar vacío o en `0` (se completa en `deduplicar-articulos`).
 - `Duplicate Reason` — dejar vacío.
@@ -30,13 +31,13 @@ description: Importa y estandariza las exportaciones crudas de cada base de dato
 
 ## Pasos
 
-- Leer cada hoja o archivo crudo y mapear sus columnas al formato estándar de `Papers`.
-- Registrar en la hoja `Search` el número exacto de registros importados por cada base y la fecha de búsqueda.
+- Leer cada archivo crudo entregado por el investigador y mapear sus columnas al formato estándar de `data/papers.csv` (UTF-8, separado por comas con comillas estándar).
+- Guardar los conteos exactos de registros importados por cada base y la fecha de búsqueda en `estado.json`.
 - Reportar cualquier campo faltante importante (por ejemplo, registros sin `DOI` ni `Year`).
-- **Decisión del investigador:** mostrar el conteo por base y pedir confirmación antes de pasar a `deduplicar-articulos`.
+- **Decisión del investigador:** mostrar el resumen por base y pedir confirmación antes de pasar a `deduplicar-articulos`.
 
 ## Al finalizar
 
-- Guardar los cambios en el Excel de seguimiento.
-- Actualizar `estado.json` con `fase_actual`: `"unificar-bases"`, `paso_actual`: `"completado"` y los conteos por base.
+- Guardar `data/papers.csv`.
+- Actualizar `estado.json` con `fase_actual`: `"unificar-bases"`, `paso_actual`: `"completado"` y el objeto `conteos_bases`.
 - Sugerir continuar con `skills/deduplicar-articulos/SKILL.md`.

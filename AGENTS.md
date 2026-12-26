@@ -14,6 +14,7 @@ Todo lo que se cree en este proyecto vive dentro de este repositorio (`camilotay
   - `documentation/pdf/` — Archivos PDF originales.
   - `documentation/md/` — Versiones en Markdown de los PDFs.
 - `templates/` — Plantillas limpias reutilizables (ej. `revision_template.xlsx`).
+- `data/` — Tablas internas de trabajo en CSV UTF-8 (`papers.csv`, `selected.csv`, etc.), fáciles de leer por IA y de exportar a Excel.
 - `estado.json` — Archivo de estado que indica qué se investiga, en qué paso va la revisión y qué decisiones tomó el investigador.
 
 ## Lectura de documentación

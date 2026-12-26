@@ -1,19 +1,19 @@
 ---
 name: deduplicar-articulos
-description: Detecta y marca registros duplicados en la hoja Papers usando DOI, PubMed ID y título normalizado, y prepara la hoja Selected con los registros únicos.
+description: Detecta y marca registros duplicados en data/papers.csv usando DOI, PubMed ID y título normalizado, y genera data/selected.csv con los registros únicos.
 ---
 
 # deduplicar-articulos
 
 ## Tarea única
 
-- Identificar y marcar duplicados en la hoja `Papers`, sin borrar ninguna fila original.
-- Copiar los registros únicos (`Duplicate = 0`) a la hoja `Selected` para iniciar el cribado.
+- Identificar y marcar duplicados en `data/papers.csv`, sin borrar ninguna fila original.
+- Generar `data/selected.csv` con los registros únicos (`Duplicate = 0`) para iniciar el cribado.
 
 ## Al iniciar
 
-- Leer `estado.json` y ubicar `archivo_seguimiento`.
-- Verificar que la hoja `Papers` tenga registros unificados; si está vacía, volver a `skills/unificar-bases/SKILL.md`.
+- Leer `estado.json`.
+- Verificar que exista `data/papers.csv` con registros unificados; si falta, volver a `skills/unificar-bases/SKILL.md`.
 
 ## Reglas de detección (en orden)
 
@@ -28,17 +28,17 @@ description: Detecta y marca registros duplicados en la hoja Papers usando DOI, 
 
 ## Pasos
 
-- Ejecutar la revisión sobre `Papers` preservando todas las filas originales.
+- Ejecutar la revisión sobre `data/papers.csv` preservando todas las filas originales.
 - Mostrar al investigador un resumen de:
-  - Total de registros en `Papers`.
+  - Total de registros en `data/papers.csv`.
   - Duplicados detectados por `DOI`, `PMID` y `Title`.
   - Casos dudosos que requieren decisión humana.
 - **Decisión del investigador:** resolver con opciones múltiples los casos dudosos (si existen) y aprobar el conteo final.
-- Copiar a la hoja `Selected` las filas con `Duplicate = 0` numerando la columna `#`.
-- Verificar que la hoja `Search` refleje automáticamente los totales y duplicados (según PRISMA 2020 en `documentation/md/bmj.n71.full/bmj.n71.full.md`).
+- Generar `data/selected.csv` con las filas donde `Duplicate = 0`, agregando `#`, `Accepted based on title and abstract`, `Recovery` y `Reason for rejection` (vacíos para el cribado).
+- Verificar coherencia de los conteos con PRISMA 2020 (`documentation/md/bmj.n71.full/bmj.n71.full.md`).
 
 ## Al finalizar
 
-- Guardar el Excel de seguimiento actualizado.
+- Guardar `data/papers.csv` actualizado y `data/selected.csv`.
 - Actualizar `estado.json` con `fase_actual`: `"deduplicar-articulos"`, `paso_actual`: `"completado"` y el conteo de duplicados y únicos.
-- Ofrecer al investigador continuar con el cribado por título y resumen.
+- Ofrecer al investigador continuar con el cribado o exportar a Excel (`skills/exportar-excel/SKILL.md`).
