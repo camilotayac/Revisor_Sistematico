@@ -17,7 +17,9 @@ description: Convierte los bloques conceptuales aprobados en estado.json en una 
 
 ## Reglas de sintaxis de Scopus
 
-- Usar `TITLE-ABS-KEY(...)` como campo principal (título, resumen y palabras clave).
+- Usar `TITLE-ABS(...)` como campo principal (solo título y resumen). Usar `TITLE-ABS-KEY(...)` únicamente si el investigador pide incluir palabras clave.
+- **Importante (evitar 0 resultados):** la fórmula con `TITLE-ABS(...)` debe pegarse en **Advanced document search**, **no** en la caja básica de *Search documents* (esa caja envuelve automáticamente lo que se pega en `TITLE-ABS-KEY(TITLE-ABS(...))`).
+- Si el investigador usa la caja básica, cambiar *Search within* a *Article title, Abstract* y pegar la expresión **sin** `TITLE-ABS(...)`.
 - Usar operadores booleanos en mayúsculas: `AND`, `OR` y **`AND NOT`** (no usar `NOT` suelto).
 - Usar comillas dobles `"..."` para frases exactas (no usar comillas simples).
 - Usar `W/n` para proximidad sin orden fijo y `PRE/n` para orden fijo, solo cuando ayude a precisar el bloque.
@@ -29,7 +31,7 @@ description: Convierte los bloques conceptuales aprobados en estado.json en una 
 
 - Armar un bloque `(...)` por cada concepto uniendo sus términos con `OR`.
 - Unir los bloques conceptuales con `AND`.
-- Envolver la consulta con `TITLE-ABS-KEY(...)` o por bloques según sea más claro y editable.
+- Entregar la fórmula en una sola línea (sin saltos) para evitar errores al pegar, tanto con `TITLE-ABS(...)` (para *Advanced document search*) como sin el envoltorio (para la caja básica).
 - Mostrar la fórmula al investigador para su revisión y aprobación.
 - Si el investigador pide ajustar amplitud o precisión, modificar solo lo solicitado.
 
