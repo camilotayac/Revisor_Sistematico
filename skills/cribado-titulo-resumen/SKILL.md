@@ -17,8 +17,7 @@ description: Apoya al investigador en el cribado por título y resumen de data/s
 - Si `data/selected.csv` no existe, volver a `skills/deduplicar-articulos/SKILL.md`.
 - Verificar si `estado.json` ya tiene definidos `criterios_inclusion` y `criterios_exclusion`.
 - Si **no están definidos**:
-  - Ayudar al investigador a redactarlos de forma clara y medible (ej. población, tipo de estudio, intervención/rúbrica, resultados, idioma, rango de años).
-  - Pedir aprobación explícita con opciones múltiples y guardarlos en `estado.json`.
+  - Detenerse y llamar a `skills/criterios-elegibilidad/SKILL.md` para definirlos y aprobarlos con el investigador.
 - Consultar `documentation/md/bmj.n71.full/bmj.n71.full.md` si se requiere verificar el registro PRISMA 2020 de exclusiones.
 
 ## Pasos
