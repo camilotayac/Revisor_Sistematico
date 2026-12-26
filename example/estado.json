@@ -1,8 +1,9 @@
 {
   "tema_investigacion": "uso de las rubricas para la calificación del aprendizaje de los estudiantes.",
   "idioma_busqueda": "en",
-  "fase_actual": "exportar-excel",
-  "paso_actual": "completado",
+  "idioma_lectura": "es",
+  "fase_actual": "calibracion-cribado",
+  "paso_actual": "0-de-87",
   "marco": "bloques conceptuales libres",
   "carpeta_datos": "example/data/",
   "archivo_seguimiento": "example/revision_seguimiento.xlsx",

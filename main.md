@@ -39,6 +39,8 @@ Orquestador principal del proyecto. Su única función es leer `estado.json` y d
   - Define criterios `I1..` y `E1..` con preguntas de opción múltiple apoyadas en el perfil real de `data/selected.csv`.
 - `calibracion-cribado` → `skills/calibracion-cribado/SKILL.md`
   - Calcula muestra aleatoria `n`, guía revisión ciega humano-IA (`data/calibracion_tyr.csv`) y mide acuerdo (`%` y kappa de Cohen).
+- `traduccion-cientifica` → `skills/traduccion-cientifica/SKILL.md`
+  - Traduce títulos y resúmenes de forma técnica, científica y concreta (sin inventar ni alucinar) cuando el investigador prefiere leer en español.
 - `cribado-titulo-resumen` → `skills/cribado-titulo-resumen/SKILL.md`
   - Con la calibración aprobada, criba los `N - n` artículos restantes en `data/selected.csv` marcando dudas para revisión humana.
 - `exportar-excel` → `skills/exportar-excel/SKILL.md`

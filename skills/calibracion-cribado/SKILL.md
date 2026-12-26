@@ -24,6 +24,9 @@ description: Calcula una muestra aleatoria estadísticamente significativa (n) d
 
 ## Protocolo de calibración a ciegas
 
+- Verificar en `estado.json` el campo `idioma_lectura` (`"es"` o `"en"`).
+- Si **no está definido**, preguntar con opciones múltiples al investigador si prefiere revisar los títulos y resúmenes en **español** o en **inglés**, y guardar la respuesta en `estado.json`.
+- Si eligió **español (`"es"`)**, llamar a `skills/traduccion-cientifica/SKILL.md` para traducir cada título y resumen de forma técnica y fiel antes de mostrarlo (sin sobrescribir el original en el CSV).
 - Presentar al investigador **un artículo o lote pequeño a la vez** de `data/calibracion_tyr.csv` mostrando: `#`, `Year`, `Document Type`, `Language`, `Title` y `Abstract`.
 - **Regla ciega:** **no mostrar la propuesta de la IA** antes de que el investigador decida.
 - Pedir al investigador con opciones múltiples:
