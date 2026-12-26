@@ -10,7 +10,14 @@ Todo lo que se cree en este proyecto vive dentro de este repositorio (`camilotay
 
 - `main.md` — Orquestador principal que lee `estado.json` y dirige el proceso hacia la skill correspondiente.
 - `skills/` — Carpeta donde viven todas las skills del proyecto (una subcarpeta por skill con su `SKILL.md`).
+- `documentation/` — Guías y documentos de referencia (ej. PRISMA), divididos en:
+  - `documentation/pdf/` — Archivos PDF originales.
+  - `documentation/md/` — Versiones en Markdown de los PDFs.
 - `estado.json` — Archivo de estado que indica qué se investiga, en qué paso va la revisión y qué decisiones tomó el investigador.
+
+## Lectura de documentación
+
+- Cuando se necesite consultar un documento de referencia (ej. PRISMA), **siempre leer el archivo `.md` dentro de `documentation/md/`**, no el PDF directamente.
 
 ## Creación de skills
 
