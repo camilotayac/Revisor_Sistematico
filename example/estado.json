@@ -147,14 +147,14 @@
     "Se definieron criterios de elegibilidad I1-I4 y E1-E6 apoyados en el perfil real de los 900 artículos de example/data/selected.csv (guardados en example/criterios_elegibilidad.md)."
   ],
   "criterios_inclusion": [
-    "I1: Artículos originales de revista revisados por pares (Article / Journal Articles).",
+    "I1: Artículos originales de revista revisados por pares (Article / Journal Articles), libros y capítulos de libro.",
     "I2: Idioma inglés o español (registros sin dato de idioma a verificación manual).",
     "I3: Sin límite de años y cualquier nivel educativo.",
     "I4: Foco principal en uso pedagógico de rúbricas para calificar/evaluar aprendizaje, desempeño o autorregulación del estudiante, o en diseño y validación psicométrica de rúbricas educativas."
   ],
   "criterios_exclusion": [
     "E1: Idioma distinto al inglés o español.",
-    "E2: Conferencia, libro o capítulo de libro.",
+    "E2: Artículo de conferencia (Conference Paper). Libros y capítulos sí se aceptan.",
     "E3: Estudio secundario (revisión sistemática, meta-análisis, scoping review, revisión de literatura o bibliometría).",
     "E4: Fuera de tema educativo o mención marginal de rúbricas.",
     "E5: Enfoque puramente automatizado con IA/LLM/ChatGPT sin aporte pedagógico o validación humana de la rúbrica.",
@@ -169,10 +169,10 @@
     "seed": 42,
     "protocolo": "a ciegas (investigador primero, luego comparación con IA)",
     "archivo": "example/data/calibracion_tyr.csv",
-    "evaluados": 0
+    "evaluados": 2
   },
   "pendientes": [
-    "Completar revisión a ciegas de los 87 artículos aleatorios en example/data/calibracion_tyr.csv",
+    "Completar revisión a ciegas de los 85 artículos restantes en example/data/calibracion_tyr.csv",
     "Medir % de acuerdo y kappa de Cohen antes de cribar los 813 artículos restantes"
   ]
 }

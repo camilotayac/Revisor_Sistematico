@@ -14,7 +14,7 @@
 
 ## Criterios de inclusión (`I`)
 
-- **I1 — Tipo de documento:** Artículos originales de revista revisados por pares (*Article* / *Journal Articles*).
+- **I1 — Tipo de documento:** Artículos originales de revista revisados por pares (*Article* / *Journal Articles*), **libros** y **capítulos de libro** (*Book* / *Book Chapter*).
 - **I2 — Idioma:** Publicados en **inglés** o **español** (los registros sin dato de idioma pasan a verificación manual).
 - **I3 — Periodo y nivel educativo:** **Sin límite de años** y **cualquier nivel educativo** (educación superior, K-12/escolar, formación continua, etc.).
 - **I4 — Enfoque temático:** Estudios cuyo foco principal sea:
@@ -26,7 +26,7 @@
 *(Estos códigos se usarán en la columna `Reason for rejection` de `data/selected.csv`.)*
 
 - **E1 — Idioma no incluido:** Artículos en idiomas distintos al inglés o español.
-- **E2 — Tipo de documento excluido:** Artículos de conferencia (*Conference Paper*), libros o capítulos de libro.
+- **E2 — Tipo de documento excluido:** Artículos de conferencia (*Conference Paper*). *(Ajustado en calibración 2/87: sí se aceptan libros y capítulos de libro.)*
 - **E3 — Estudio secundario:** Revisiones sistemáticas, meta-análisis, *scoping reviews*, revisiones de literatura o bibliometrías.
 - **E4 — Fuera de tema / sin uso real de rúbrica:** Estudios fuera del ámbito educativo o que solo mencionan la rúbrica de forma marginal.
 - **E5 — Enfoque puramente automatizado con IA/LLM:** Estudios centrados únicamente en entrenar, evaluar o comparar modelos de IA/LLM/ChatGPT para calificación automatizada sin aporte pedagógico o de validación humana de la rúbrica.
