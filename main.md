@@ -43,6 +43,8 @@ Orquestador principal del proyecto. Su única función es leer `estado.json` y d
   - Traduce títulos y resúmenes de forma técnica, científica y concreta (sin inventar ni alucinar) cuando el investigador prefiere leer en español.
 - `cribado-titulo-resumen` → `skills/cribado-titulo-resumen/SKILL.md`
   - Con la calibración aprobada, criba los `N - n` artículos restantes en `data/selected.csv` marcando dudas para revisión humana.
+- `recuperacion-texto-completo` → `skills/recuperacion-texto-completo/SKILL.md`
+  - Asigna `ID` numérico a los aceptados, crea `PDF/`, nombra cada archivo `PDF/<ID>.pdf`, valida concordancia y lista los faltantes.
 - `exportar-excel` → `skills/exportar-excel/SKILL.md`
   - Exporta `data/*.csv` y los conteos de `estado.json` al `.xlsx` formateado usando `templates/revision_template.xlsx`.
 - *(Se irán agregando nuevas entradas aquí a medida que se creen más skills en `skills/`.)*

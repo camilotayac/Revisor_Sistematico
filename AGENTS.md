@@ -16,6 +16,7 @@ Todo lo que se cree en este proyecto vive dentro de este repositorio (`camilotay
 - `templates/` — Plantillas limpias reutilizables (ej. `revision_template.xlsx`).
 - `csv/` — Archivos CSV crudos descargados de cada base de datos (se crea automáticamente si no existe).
 - `data/` — Tablas internas de trabajo en CSV UTF-8 (`papers.csv`, `selected.csv`, etc.), fáciles de leer por IA y de exportar a Excel.
+- `PDF/` — Artículos de texto completo recuperados, nombrados con el `ID` numérico asignado (`PDF/1.pdf`, `PDF/2.pdf`, etc.).
 - `estado.json` — Archivo de estado que indica qué se investiga, en qué paso va la revisión y qué decisiones tomó el investigador.
 
 ## Lectura de documentación
