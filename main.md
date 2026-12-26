@@ -25,6 +25,8 @@ Orquestador principal del proyecto. Su única función es leer `estado.json` y d
     - `skills/formula-google-scholar/SKILL.md`
     - `skills/formula-eric/SKILL.md`
     - `skills/formula-ebsco/SKILL.md`
+- `refinar-busqueda` → `skills/refinar-busqueda/SKILL.md`
+  - Analiza una muestra piloto (~100 artículos) y el conteo total para detectar ruido y refinar la fórmula con el investigador.
 - `seguimiento-excel` → `skills/seguimiento-excel/SKILL.md`
   - Inicializa las tablas internas de trabajo en `data/*.csv` (UTF-8).
 - `unificar-bases` → `skills/unificar-bases/SKILL.md`

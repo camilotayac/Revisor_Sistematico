@@ -34,6 +34,7 @@ description: Coordina la construcción de la estrategia de búsqueda en inglés:
   - `"google-scholar"` → `skills/formula-google-scholar/SKILL.md`
   - `"eric"` → `skills/formula-eric/SKILL.md`
   - `"ebsco"` → `skills/formula-ebsco/SKILL.md`
+- Tras la búsqueda piloto en una base principal (ej. Scopus): si el número de resultados es demasiado alto o bajo, llamar a `skills/refinar-busqueda/SKILL.md` con una muestra piloto (~100 artículos) y el total encontrado.
 
 ## Al finalizar (o al pausar)
 
