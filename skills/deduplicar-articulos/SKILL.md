@@ -29,13 +29,16 @@ description: Detecta y marca registros duplicados en data/papers.csv usando DOI,
 
 ## Pasos
 
-- Ejecutar la revisión sobre `data/papers.csv` preservando todas las filas originales.
+- Ejecutar el script reutilizable `skills/deduplicar-articulos/deduplicar.py` (Python estándar, sin dependencias externas):
+  - `python3 skills/deduplicar-articulos/deduplicar.py --papers data/papers.csv --selected data/selected.csv`
+  - Usar `--dry-run` si se desea revisar conteos antes de escribir archivos.
+- El script preserva todas las filas originales en `data/papers.csv`.
 - Mostrar al investigador un resumen de:
   - Total de registros en `data/papers.csv`.
   - Duplicados detectados por `DOI`, `PMID` y `Title`.
   - Casos dudosos que requieren decisión humana.
 - **Decisión del investigador:** resolver con opciones múltiples los casos dudosos (si existen) y aprobar el conteo final.
-- Generar `data/selected.csv` con las filas donde `Duplicate = 0`, agregando `#`, `Accepted based on title and abstract`, `Recovery` y `Reason for rejection` (vacíos para el cribado).
+- Verificar que `data/selected.csv` contenga solo las filas donde `Duplicate = 0`, con `#`, `Accepted based on title and abstract`, `Recovery` y `Reason for rejection`.
 - Verificar coherencia de los conteos con PRISMA 2020 (`documentation/md/bmj.n71.full/bmj.n71.full.md`).
 
 ## Al finalizar
