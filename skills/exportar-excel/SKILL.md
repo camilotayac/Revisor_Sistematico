@@ -17,16 +17,15 @@ description: Exporta las tablas internas de trabajo (data/*.csv) y los conteos d
 
 ## Pasos
 
-- Copiar `templates/revision_template.xlsx` hacia la ruta de salida indicada por el investigador (o `revision_seguimiento.xlsx`).
-- Cargar cada CSV (UTF-8) en su hoja correspondiente preservando encabezados y formato:
+- Ejecutar el script reutilizable `skills/exportar-excel/exportar.py` (requiere `openpyxl`, ejecutable con `uv run --with openpyxl`):
+  - `uv run --with openpyxl python3 skills/exportar-excel/exportar.py --template templates/revision_template.xlsx --data-dir data --estado estado.json --output revision_seguimiento.xlsx`
+- El script carga cada CSV (UTF-8) en su hoja correspondiente preservando encabezados y formato:
   - `data/papers.csv` → hoja `Papers`
   - `data/selected.csv` → hoja `Selected`
   - `data/accepted_and_recovered.csv` → hoja `Accepted_and_Recovered`
   - `data/sesgo.csv` → hoja `Sesgo`
   - `data/reading.csv` → hoja `Reading`
-- Actualizar en la hoja `Search` el `tema_investigacion`, la fecha actual y los conteos por base desde `estado.json`.
-- Verificar que las fórmulas PRISMA 2020 de la hoja `Search` queden intactas (sin errores ni wrappers incompatibles).
-- Usar Python (`openpyxl`) para evitar problemas de separador regional (`,` vs `;`) al abrir en Excel.
+- Actualiza en la hoja `Search` el `tema_investigacion`, la fecha actual y los conteos por base desde `estado.json`, dejando intactas las fórmulas PRISMA 2020.
 
 ## Al finalizar
 

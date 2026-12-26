@@ -30,9 +30,11 @@ description: Completa metadatos faltantes en data/papers.csv (DOI, PubMed ID, Ab
 
 ## Pasos
 
-- Ejecutar primero el cruce interno y mostrar cuántos campos se completaron.
-- Preguntar al investigador (con opciones múltiples) si desea continuar con las consultas a APIs públicas (Crossref / OpenAlex / PubMed).
-- Registrar el origen de los datos completados (ej. en una columna opcional `Metadata Source` o en el resumen del reporte).
+- Ejecutar primero el cruce interno con `skills/completar-metadatos/completar.py` (Python estándar, sin dependencias externas):
+  - `python3 skills/completar-metadatos/completar.py --papers data/papers.csv`
+- Mostrar cuántos campos se completaron y preguntar al investigador (con opciones múltiples) si desea continuar con las consultas a APIs públicas:
+  - `python3 skills/completar-metadatos/completar.py --papers data/papers.csv --apis`
+- Registrar el origen de los datos completados (ej. en el resumen del reporte y en `estado.json`).
 - Mostrar al investigador un resumen de antes vs. después de campos faltantes.
 
 ## Al finalizar

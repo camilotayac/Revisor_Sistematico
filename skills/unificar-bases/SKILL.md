@@ -44,7 +44,9 @@ description: Importa y estandariza las exportaciones crudas de cada base de dato
 
 ## Pasos
 
-- Leer cada archivo crudo entregado por el investigador y mapear sus columnas al formato estándar de `data/papers.csv` (UTF-8, separado por comas con comillas estándar).
+- Ejecutar el script reutilizable `skills/unificar-bases/unificar.py` (Python estándar, sin dependencias externas):
+  - `python3 skills/unificar-bases/unificar.py --input-dir csv --output data/papers.csv`
+- El script mapea automáticamente `scopus.csv`, `wos.txt`, `pubmed.csv`/`.nbib`, `eric.nbib`, `google.csv` y CSV genéricos al formato estándar UTF-8.
 - Guardar los conteos exactos de registros importados por cada base y la fecha de búsqueda en `estado.json`.
 - Reportar cualquier campo faltante importante (por ejemplo, registros sin `DOI`, `Year`, `Abstract` o `Source`).
 - **Decisión del investigador:** mostrar el resumen por base y pedir confirmación antes de pasar a `completar-metadatos`.
