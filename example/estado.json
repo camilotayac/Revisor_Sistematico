@@ -2,8 +2,8 @@
   "tema_investigacion": "uso de las rubricas para la calificación del aprendizaje de los estudiantes.",
   "idioma_busqueda": "en",
   "idioma_lectura": "es",
-  "fase_actual": "cribado-titulo-resumen",
-  "paso_actual": "completado",
+  "fase_actual": "recuperacion-texto-completo",
+  "paso_actual": "56-de-589",
   "marco": "bloques conceptuales libres",
   "carpeta_datos": "example/data/",
   "archivo_seguimiento": "example/revision_seguimiento.xlsx",
@@ -193,8 +193,20 @@
       "No": 9
     }
   },
+  "recuperacion": {
+    "buscados": 589,
+    "descargados_pdf": 56,
+    "validados_ok": 55,
+    "por_revisar": 1,
+    "no_coincide": 0,
+    "invalidos": 0,
+    "faltantes": 533,
+    "carpeta": "example/PDF/",
+    "nota_revisar": "ID 343 (343.pdf): PDF válido sin texto extraíble (posible escaneo)."
+  },
   "pendientes": [
-    "Iniciar recuperación de texto completo (Recovery) para los 589 artículos incluidos",
-    "Evaluar elegibilidad/riesgo de sesgo (Sesgo) y extracción de datos (Reading)"
+    "Verificar manualmente el PDF marcado como REVISAR: example/PDF/343.pdf",
+    "Intentar recuperar manualmente o vía biblioteca universitaria los 533 artículos faltantes (o marcarlos como Recovery=No)",
+    "Crear skills faltantes: evaluacion-sesgo y extraccion-datos"
   ]
 }
