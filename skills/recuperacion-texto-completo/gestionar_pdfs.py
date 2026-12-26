@@ -304,6 +304,15 @@ def lookup_pmc_pdf(pmid: str) -> str:
     return ""
 
 
+def lookup_eric_pdf(link: str) -> str:
+    if not link:
+        return ""
+    m = re.search(r"\b(E[DJ]\d{6,7})\b", link)
+    if not m:
+        return ""
+    return f"https://files.eric.ed.gov/fulltext/{m.group(1)}.pdf"
+
+
 def download_open_access(accepted_path: str, pdf_dir: str, email: str = "", max_items: int = 0) -> None:
     os.makedirs(pdf_dir, exist_ok=True)
     with open(accepted_path, "r", encoding="utf-8-sig", newline="") as f:
@@ -344,6 +353,9 @@ def download_open_access(accepted_path: str, pdf_dir: str, email: str = "", max_
             pmc = lookup_pmc_pdf(pmid)
             if pmc:
                 urls_to_try.append(("PMC", pmc))
+        eric_pdf = lookup_eric_pdf(link)
+        if eric_pdf:
+            urls_to_try.append(("ERIC", eric_pdf))
         if link.lower().endswith(".pdf"):
             urls_to_try.append(("Link", link))
 

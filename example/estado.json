@@ -3,7 +3,7 @@
   "idioma_busqueda": "en",
   "idioma_lectura": "es",
   "fase_actual": "recuperacion-texto-completo",
-  "paso_actual": "56-de-589",
+  "paso_actual": "104-de-589",
   "marco": "bloques conceptuales libres",
   "carpeta_datos": "example/data/",
   "archivo_seguimiento": "example/revision_seguimiento.xlsx",
@@ -195,18 +195,19 @@
   },
   "recuperacion": {
     "buscados": 589,
-    "descargados_pdf": 56,
-    "validados_ok": 55,
-    "por_revisar": 1,
+    "descargados_pdf": 104,
+    "validados_ok": 102,
+    "por_revisar": 2,
     "no_coincide": 0,
     "invalidos": 0,
-    "faltantes": 533,
+    "faltantes": 485,
+    "eric_descargados": 48,
     "carpeta": "example/PDF/",
-    "nota_revisar": "ID 343 (343.pdf): PDF válido sin texto extraíble (posible escaneo)."
+    "nota_revisar": "ID 343 (343.pdf) e ID 558 (558.pdf): PDFs válidos sin texto extraíble (posibles escaneos)."
   },
   "pendientes": [
-    "Verificar manualmente el PDF marcado como REVISAR: example/PDF/343.pdf",
-    "Intentar recuperar manualmente o vía biblioteca universitaria los 533 artículos faltantes (o marcarlos como Recovery=No)",
+    "Verificar manualmente los 2 PDFs marcados como REVISAR: example/PDF/343.pdf y example/PDF/558.pdf",
+    "Intentar recuperar manualmente o vía biblioteca universitaria los 485 artículos en example/data/faltantes_universidad.csv",
     "Crear skills faltantes: evaluacion-sesgo y extraccion-datos"
   ]
 }

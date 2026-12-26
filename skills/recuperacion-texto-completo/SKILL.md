@@ -27,7 +27,7 @@ description: Asigna un ID numérico a cada artículo aceptado en título y resum
 - **1. Inicializar lista y carpeta `PDF/`:**
   - `python3 skills/recuperacion-texto-completo/gestionar_pdfs.py --init --selected data/selected.csv --output data/accepted_and_recovered.csv --pdf-dir PDF`
 - **2. Recuperación de PDFs:**
-  - Intentar descargar PDFs de acceso abierto legítimo (OpenAlex, Unpaywall con `--email` opcional y PMC):
+  - Intentar descargar PDFs de acceso abierto legítimo (OpenAlex, Unpaywall con `--email` opcional, PMC y ERIC `files.eric.ed.gov`):
     - `python3 skills/recuperacion-texto-completo/gestionar_pdfs.py --download-oa --accepted data/accepted_and_recovered.csv --pdf-dir PDF`
     - Usar `--max 10` para probar primero con un lote pequeño antes de correr todo.
     - Nunca elude muros de pago ni CAPTCHAs; si un enlace no entrega un PDF real (`%PDF-`), no se guarda.
