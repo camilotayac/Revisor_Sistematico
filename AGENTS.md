@@ -2,6 +2,10 @@
 
 Todo lo que se cree en este proyecto vive dentro de este repositorio (`camilotayac/Revisor_Sistematico`). No se usa configuración global.
 
+## Al iniciar una revisión
+
+- Leer y seguir `main.md`.
+
 ## Estructura de carpetas
 
 - `main.md` — Orquestador principal que lee `estado.json` y dirige el proceso hacia la skill correspondiente.
