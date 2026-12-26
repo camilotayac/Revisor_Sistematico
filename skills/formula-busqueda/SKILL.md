@@ -1,15 +1,15 @@
 ---
 name: formula-busqueda
-description: Define el tema, los conceptos clave, sinónimos y bases de datos para una revisión sistemática, y llama a la skill específica de cada base elegida para generar su fórmula de búsqueda.
+description: Coordina la construcción de la estrategia de búsqueda en inglés: define tema, marco y conceptos en estado.json, llama a terminos-busqueda y luego a la skill de cada base de datos elegida.
 ---
 
 # formula-busqueda
 
 ## Tarea única
 
-- Preparar y aprobar los bloques conceptuales de búsqueda con el investigador.
-- Llamar a la skill correspondiente de cada base de datos elegida para generar su fórmula.
-- No redacta directamente la sintaxis específica de cada base; eso lo hace cada sub-skill.
+- Coordinar el bloque de fórmula de búsqueda: definir tema, marco, conceptos y bases de datos en `estado.json`.
+- No expande los sinónimos ni redacta la sintaxis de cada base; delega cada tarea a su propia sub-skill.
+- Las instrucciones y la conversación son en **español**; los **términos y fórmulas de búsqueda** se trabajan en **inglés**.
 
 ## Al iniciar
 
@@ -25,11 +25,7 @@ description: Define el tema, los conceptos clave, sinónimos y bases de datos pa
 
 - Descomponer el tema en conceptos clave (sugerir un marco como PICO, PCC u otro según el tipo de revisión).
 - Esperar confirmación del investigador sobre el marco y los conceptos.
-- Para cada concepto, proponer:
-  - Términos principales.
-  - Sinónimos y variantes en inglés y español.
-  - Términos controlados si aplican (MeSH, DeCS, Emtree, IEEE, etc.).
-- **Decisión del investigador:** pedir que apruebe, elimine o agregue términos antes de generar cualquier fórmula.
+- Llamar a `skills/terminos-busqueda/SKILL.md` para analizar y aprobar las variantes, siglas y sinónimos en **inglés** de cada concepto.
 - Preguntar en qué bases de datos se va a buscar y guardar la selección en `estado.json`.
 - Llamar únicamente a las sub-skills de las bases elegidas:
   - `"scopus"` → `skills/formula-scopus/SKILL.md`
@@ -45,13 +41,14 @@ description: Define el tema, los conceptos clave, sinónimos y bases de datos pa
   - `formulas_generadas`: lista de bases ya completadas.
   - Las decisiones tomadas por el investigador.
   - Los elementos pendientes.
-- Mostrar al investigador qué archivos se guardaron en `formulas/` y dónde.
+- Mostrar al investigador qué archivos se guardaron en `terminos_busqueda.md` y `formulas/`.
 
 ## Ejemplo mínimo de `estado.json`
 
 ```json
 {
   "tema_investigacion": "",
+  "idioma_busqueda": "en",
   "fase_actual": "formula-busqueda",
   "paso_actual": "definir-tema",
   "marco": "",
@@ -62,7 +59,7 @@ description: Define el tema, los conceptos clave, sinónimos y bases de datos pa
   "pendientes": [
     "Definir qué se quiere investigar",
     "Elegir marco y conceptos clave",
-    "Aprobar sinónimos y términos controlados",
+    "Aprobar términos y siglas en inglés (terminos-busqueda)",
     "Elegir bases de datos",
     "Generar y aprobar fórmulas por base de datos"
   ]

@@ -17,7 +17,8 @@ Orquestador principal del proyecto. Su única función es leer `estado.json` y d
 ## Mapa de skills
 
 - `formula-busqueda` → `skills/formula-busqueda/SKILL.md`
-  - Define conceptos, sinónimos y bases de datos, y llama a:
+  - Define marco, conceptos y bases de datos, y llama a:
+    - `skills/terminos-busqueda/SKILL.md` (variantes, siglas y sinónimos en inglés)
     - `skills/formula-scopus/SKILL.md`
     - `skills/formula-wos/SKILL.md`
     - `skills/formula-pubmed/SKILL.md`
