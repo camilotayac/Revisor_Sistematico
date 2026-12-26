@@ -14,6 +14,7 @@ description: Detecta y marca registros duplicados en data/papers.csv usando DOI,
 
 - Leer `estado.json`.
 - Verificar que exista `data/papers.csv` con registros unificados; si falta, volver a `skills/unificar-bases/SKILL.md`.
+- Se recomienda haber ejecutado `skills/completar-metadatos/SKILL.md` previamente para detectar duplicados con mayor precisión.
 
 ## Reglas de detección (en orden)
 

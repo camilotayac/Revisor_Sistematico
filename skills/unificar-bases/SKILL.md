@@ -35,18 +35,22 @@ description: Importa y estandariza las exportaciones crudas de cada base de dato
 - `Title` — título completo limpio.
 - `Year` — año de publicación en formato numérico (4 dígitos).
 - `Authors` — autores tal como vienen en la exportación.
+- `Source` — nombre de la revista, libro o conferencia.
+- `Document Type` — tipo de documento (artículo, revisión, conferencia, etc.).
 - `Language of Original Document` — idioma original si la base lo reporta.
+- `Abstract` — resumen completo si la exportación lo incluye.
+- `Link` — URL del registro o artículo.
 - `Database` — nombre consistente de la base (`Scopus`, `WoS`, `PubMed`, `Google Scholar`, `ERIC`, `EBSCO`).
 
 ## Pasos
 
 - Leer cada archivo crudo entregado por el investigador y mapear sus columnas al formato estándar de `data/papers.csv` (UTF-8, separado por comas con comillas estándar).
 - Guardar los conteos exactos de registros importados por cada base y la fecha de búsqueda en `estado.json`.
-- Reportar cualquier campo faltante importante (por ejemplo, registros sin `DOI` ni `Year`).
-- **Decisión del investigador:** mostrar el resumen por base y pedir confirmación antes de pasar a `deduplicar-articulos`.
+- Reportar cualquier campo faltante importante (por ejemplo, registros sin `DOI`, `Year`, `Abstract` o `Source`).
+- **Decisión del investigador:** mostrar el resumen por base y pedir confirmación antes de pasar a `completar-metadatos`.
 
 ## Al finalizar
 
 - Guardar `data/papers.csv`.
 - Actualizar `estado.json` con `fase_actual`: `"unificar-bases"`, `paso_actual`: `"completado"` y el objeto `conteos_bases`.
-- Sugerir continuar con `skills/deduplicar-articulos/SKILL.md`.
+- Sugerir continuar con `skills/completar-metadatos/SKILL.md`.

@@ -30,7 +30,9 @@ Orquestador principal del proyecto. Su única función es leer `estado.json` y d
 - `seguimiento-excel` → `skills/seguimiento-excel/SKILL.md`
   - Inicializa las tablas internas de trabajo en `data/*.csv` (UTF-8).
 - `unificar-bases` → `skills/unificar-bases/SKILL.md`
-  - Importa y estandariza las exportaciones crudas hacia `data/papers.csv`.
+  - Importa y estandariza las exportaciones crudas (incluyendo revista, resumen, tipo y URL) hacia `data/papers.csv`.
+- `completar-metadatos` → `skills/completar-metadatos/SKILL.md`
+  - Completa datos faltantes en `data/papers.csv` (primero cruce interno entre bases y luego APIs públicas: PubMed, Crossref, OpenAlex).
 - `deduplicar-articulos` → `skills/deduplicar-articulos/SKILL.md`
   - Marca duplicados en `data/papers.csv` (DOI, PMID y título normalizado) y genera `data/selected.csv`.
 - `exportar-excel` → `skills/exportar-excel/SKILL.md`
