@@ -1,0 +1,338 @@
+ID 1 | 10.30827/sendebar.v30i0.8512 | A rasch-based validation of the evaluation rubric for consecutive interpreting performance; [Validación en base a Modelo Rasch, como criterio para la valoración del rendimiento de la interpretación consecutiva]
+ID 3 | 10.1007/s10643-015-0727-0 | Rubrics as a Tool in Writing Instruction: Effects on the Opinion Essays of First and Second Graders
+ID 4 | 10.1007/978-981-33-4232-3_27 | Challenging the Role of Rubrics: Perspectives from a Private University in Lebanon
+ID 5 | 10.1111/jan.70819 | Development and Preliminary Evaluation of a Fundamentals of Care Practice Process Rubric for Person-Centred Clinical Reasoning in Nursing Education
+ID 6 | 10.1016/j.heliyon.2024.e36394 | Effects of grading rubrics on EFL learners’ writing in an EMI setting
+ID 7 | 10.4324/9781003445432 | INTRODUCTION TO RUBRICS: An Assessment Tool to Save Grading Time, Convey Effective Feedback, and Promote Student Learning, SECOND EDITION
+ID 8 | 10.1007/978-981-96-9833-2_7 | Developing and Validating a Rubric to Evaluate Literature Instruction Textbooks for Foreign Language Learners
+ID 9 | 10.5334/jime.506 | Designing a rubric to measure elements of transformative learning in online learning: A case study of a futurelearn MOOC
+ID 10 | 10.1007/s10755-024-09771-z | Introduction to the SRL-S Rubric for Evaluation of Innovative Higher Educational Technology for Self-Regulated Learning
+ID 11 | 10.1080/02602938.2018.1522528 | Good and bad practices in rubrics: the perspectives of students and educators
+ID 12 | 10.1007/s11423-025-10521-x | Development and validation of a learning analytics rubric for self-regulated learning
+ID 13 | 10.3102/0013189x14542154 | Common Structural Design Features of Rubrics May Represent a Threat to Validity
+ID 14 | 10.29140/ice.v5n3.792 | Reconceptualizing Critical Cultural Awareness for the Context of FL Literature Education: the Development of an Assessment Rubric for the Secondary Level
+ID 15 | 10.1080/0142159x.2025.2603349 | Developing a quality assessment rubric for online videos used for teaching procedural skills
+ID 16 | 10.1353/pla.2024.a931771 | Strength in Flexibility: Using a Flexible Programmatic Instruction Rubric to Promote Librarian Autonomy and Assess IL Skills
+ID 18 | 10.1080/25742981.2026.2728662 | A document analysis of assessment rubrics designed by Australian secondary school Physical Education teachers
+ID 19 | 10.3390/bs15040532 | Point Values on Scoring Rubrics Influence Self-Regulated Learning for STEM Material
+ID 20 | 10.1080/01443410.2015.1031088 | Beyond correctness: development and validation of concept-based categorical scoring rubrics for diagnostic purposes
+ID 21 | 10.1097/pep.0000000000000667 | Development of a grading rubric to assess learning in pediatric physical therapy education
+ID 22 | 10.1080/1547688x.2022.2038746 | Support for Coteaching in Clinical Practice: The Development and Use of a Coassessing Rubric for Collaboratively Analyzing Student Learning
+ID 24 | 10.1016/b978-0-12-814702-3.00013-5 | Rubrics: Tools to Make Grading More Fair and Efficient
+ID 26 | 10.1007/978-3-319-10274-0_9 | Assessing Music Performance Process and Outcome Through a Rubric: Ways and Means
+ID 27 | 10.1016/j.asw.2020.100468 | Co-constructed rubrics and assessment for learning: The impact on middle school students’ attitudes and writing skills
+ID 28 | 10.1080/10494820.2018.1553187 | When is the best time to use rubrics in flipped learning? A study on students’ learning achievement, metacognitive awareness, and cognitive load
+ID 29 | 10.3928/01484834-20211128-07 | Utility and Acceptability of a Peer Assessment Rubric to Improve Interprofessional Learning
+ID 32 | 10.1007/s10459-015-9664-3 | Inter-rater reliability and generalizability of patient note scores using a scoring rubric based on the USMLE Step-2 CS format
+ID 34 | 10.4103/jehp.jehp_532_19 | A modified tool for 'reflective practice' in medical education: Adaptation of the REFLECT rubric in Persian
+ID 35 | 10.15760/comminfolit.2022.16.1.3 | Flexibility Is Key: Co-creating a Rubric for Programmatic Instructional Assessment
+ID 36 | 10.1145/3371155 | The teacher accessibility, equity, and content (TEC) rubric for evaluating computing curricula
+ID 37 | 10.1016/j.asw.2023.100723 | Developing and evaluating a set of process and product-oriented classroom assessment rubrics for assessing digital multimodal collaborative writing in L2 classes
+ID 39 | 10.47836/pjssh.33.2.03 | Exploring Postgraduate Students’ Experience with Rubric-referenced Assessment: Limitations and Solutions
+ID 40 | 10.3138/jvme-2022-0011 | Validation of a Rubric Used for Skills-Based Assessment of Veterinary Students Performing Simulated Ovariohysterectomy on a Model
+ID 42 | 10.1007/s11423-019-09668-1 | Solving instructional design dilemmas to develop a Video Enhanced Rubric with modeling examples to support mental model development of complex skills: the Viewbrics-project use case
+ID 43 | 10.1186/s12909-026-09404-3 | A modified murtagh-style safe diagnostic rubric for general practice training: preliminary validity evidence from a real-world implementation study
+ID 44 | 10.1016/j.chb.2019.07.011 | Video-or text-based rubrics: What is most effective for mental model growth of complex skills within formative assessment in secondary schools?
+ID 45 | 10.4018/978-1-7998-1219-7.ch010 | Making language learning more inclusive: Introducing rubrics to adult students to improve written performance
+ID 46 | 10.1016/j.nedt.2014.06.009 | The Korean version of the Lasater Clinical Judgment Rubric: A validation study
+ID 47 | 10.1080/14703297.2024.2311701 | Developing a rubric for assessing students’ competencies in entrepreneurial-STEM learning context
+ID 48 | 10.1026/0049-8637/a000296 | Do Rubrics Enhance Self-Assessment Accuracy? A Replication Experiment and Exploration of Effects on Performance; [Effekte von Rubrics auf die Selbsturteilsgenauigkeit, Regulation und Leistung]
+ID 49 | 10.55890/2452-3011.1406 | Beyond the Numbers: A Mixed-method Evaluation of Faculty, Peer, and Self-assessment Using Rubrics in Blood Pressure Determination Among Phase 1 MBBS Students
+ID 51 | 10.3991/ijim.v16i09.28107 | Designing an Android-Based Peer Assessment E-Rubric
+ID 52 | 10.1007/s10798-025-09980-3 | A systematic approach to evaluating architectural portfolios: architectural portfolio evaluation rubric (APER)
+ID 54 | 10.1007/s10798-020-09635-5 | Using analytical rubrics to assess technological solutions in the technology classroom
+ID 55 | 10.1186/s40468-026-00428-6 | Measuring transformative agency in PBL and e-PBL: development and validation of an assessment rubric
+ID 57 | 10.1111/eje.12318 | Faculty calibration and students’ self-assessments using an instructional rubric in preparation for a practical examination
+ID 58 | 10.14198/raei.2022.36.05 | Testing the Reliability of two Rubrics Used in Official English Certificates for the Assessment of Writing
+ID 59 | 10.1007/978-81-322-1602-5_59 | A rubric based assessment of student performance using fuzzy logic
+ID 60 | 10.1007/978-981-15-8554-8_4 | Rubric-Based Self-Assessment of Chinese-English Interpreting
+ID 61 | 10.3390/educsci11080441 | The assessment evaluation rubric: Promoting learning and learner-centered teaching through assessment in face-to-face or distanced higher education
+ID 63 | 10.1016/j.asw.2021.100602 | Constructing a data-based analytic rubric for an academic blog post
+ID 64 | 10.1007/s44445-025-00008-z | Rubric system for the evaluation of root canal treatment of single canal tooth performed by preclinical dental students: a cross-sectional study
+ID 65 | 10.1186/s12909-020-02163-9 | Learning to prescribe and instruct exercise in physiotherapy education through authentic continuous assessment and rubrics
+ID 66 | 10.5209/rced.51915 | How use rubrics for enhancing real formative assessment?; [¿Cómo emplear las rúbricas para implementar una verdadera evaluación formativa?]
+ID 67 | 10.1080/10627197.2025.2562801 | Impacts of Formative Use of Rubrics on Secondary School Students’ Academic Performance on Quadratic Equation Problems
+ID 68 | 10.4103/njca.njca_103_23 | Development of Analytic Rubric for Assessing Written Assignments for Evaluating Higher Order Cognition in the First Phase Neuroanatomy Module
+ID 69 | 10.1111/eje.12395 | Introduction of integrated dental training jaw models and rubric criteria
+ID 70 | 10.1186/s40468-025-00371-y | Assessment for learning or assessment for scoring? Washback of analytic rubrics in Vietnamese EFL classrooms
+ID 71 | 10.1080/87567555.2021.1909525 | Designing an Instrument to Measure Student Perceptions of Integrative Learning: Operationalizing AAC&U’s Integrative Learning VALUE Rubric
+ID 75 | 10.1007/s10755-025-09817-w | A Rubric for Microcredential Evaluation: Strengthening Quality Assurance
+ID 76 | 10.1186/s12909-019-1454-9 | Improving clinical judgment by simulation: A randomized trial and validation of the Lasater clinical judgment rubric in Chinese
+ID 78 | 10.1353/pla.2014.0011 | Situating information literacy within the curriculum: Using a rubric to shape a program
+ID 79 | 10.1007/978-981-10-3045-1_7 | The Use and Design of Rubrics to Support Assessment for Learning
+ID 80 | 10.1186/s12909-025-07193-9 | Factors influencing the agreement between teachers and students in the assessment of preclinical endodontics using a rubric
+ID 82 | 10.2190/ec.50.1.e | The impact of different scoring rubrics for grading virtual patient-based exams
+ID 83 | 10.1016/j.ft.2014.06.005 | Designing a rubric to assess the competences of the practicum course of the physiotherapy degree: Students' perception on its usefulness; [Diseño de una rúbrica para evaluar las competencias del prácticum del grado en fisioterapia: Percepción de su utilidad por los estudiantes]
+ID 84 | 10.1057/s41599-026-07242-8 | CALP-Bloom’s evaluation rubric for EMI classrooms: a Delphi study
+ID 86 | 10.1002/jdd.13831 | Rubric for peer evaluation of oral presentations: Use and perceptions among experienced and non-experienced students
+ID 87 | 10.1007/978-981-19-9201-8_9 | Assessment, Assessment Rubrics and Feedback
+ID 88 | 10.1037/stl0000219 | Mentorship of undergraduate research experiences: Best practices, learning goals, and an assessment rubric.
+ID 90 | 10.5195/lawreview.2024.1048 | CULTURALLY PROFICIENT LAWYERING: A FRAMEWORK AND RUBRIC SUPPORTING LEARNING OUTCOMES AND OBJECTIVES
+ID 91 | 10.1067/j.cpradiol.2023.08.017 | Using Rubrics to Evaluate E-Learning Tools in Radiology Education
+ID 92 | 10.7771/1541-5015.1844 | Grading for growth: Using sliding scale rubrics to motivate struggling learners
+ID 93 | 10.4324/9781003221463-17 | THE USE OF TECHNOLOGY FOR REDESIGNING L2 LANGUAGE ASSESSMENTS: Tasks, Rubrics, and Feedback in Emergency Remote Teaching Contexts
+ID 94 | 10.1080/87567555.2023.2201670 | Inclusive-Equity Rubric and its Evaluation of Introductory Biology Course Syllabi
+ID 95 | 10.1080/87567555.2025.2549329 | The Teaching Philosophy Rubric (TPR): A Reflection Tool for Teaching Statements
+ID 96 | 10.1080/02602938.2012.758229 | Comparing student learning experiences of in-text commentary and rubric-articulated feedback: Strategies for formative assessment
+ID 99 | 10.1186/s40468-025-00387-4 | Tracking progress to foster motivation: implementing a rubric-based P-score model in Japanese university EFL courses
+ID 101 | 10.1177/1052562916644283 | A Rubric for Evaluating Student Analyses of Business Cases
+ID 102 | 10.3390/su12239826 | Assessing master students’ competencies using rubrics: Lessons learned from future secondary education teachers
+ID 104 | 10.1177/00333549261442171 | Developing and Applying an Evaluative Rubric to Support Continuing Education for Disease Intervention Professionals
+ID 105 | 10.1186/s12909-024-06261-w | Students’ performance in clinical class II composite restorations: a case study using analytic rubrics
+ID 107 | 10.1186/s12903-026-08667-y | Effectiveness of a structured rubric-based assessment in preclinical crown preparation training: a randomized controlled trial
+ID 108 | 10.1177/1076217519862316 | Role of Rubrics and Gifted Students
+ID 109 | 10.1007/978-3-662-68741-3_3 | Applying Peer Rubric Feedback in Foreign Language Teacher Education: Fostering Pre-service Teachers’ Oral Feedback Skills Through Facilitating Reflective Moments
+ID 110 | 10.1002/jaal.423 | Beyond the rubric: Think-alouds as a diagnostic assessment tool for high school writing teachers
+ID 111 | 10.1016/j.system.2024.103400 | Assessment of Interactional Competence in L2 German: Integrating an innovative rubric to help language teachers effectively evaluate pragmatics
+ID 112 | 10.1002/bmb.21760 | Teaching and assessing undergraduate collaboration skills scaffolded through the biochemistry curriculum using collaboration rubrics and student learning contracts
+ID 114 | 10.1186/s40468-024-00338-5 | Revisiting the effectiveness of a performance decision tree-style rubric compared to a grid-style rubric
+ID 115 | 10.1080/1750399x.2025.2491215 | Matching learning outcomes and assessment criteria in a rubric-based evaluation of a scientific translation course: a meta-assessment study
+ID 116 | 10.5281/zenodo.7062090 | Are your rubrics hitting the mark? An exploration of the use of rubrics for project-based learning in engineering
+ID 117 | 10.1002/soej.12658 | Assessing proxies of knowledge and difficulty with rubric-based instruments
+ID 118 | 10.1007/978-3-031-33541-9_11 | An Indigenous Rubric for Assessing Dispensing Drugs in English of Thai Pharmacy Students: Reliability and Perception Issues
+ID 121 | 10.3998/mpub.14519518 | Rubrics: What Every Teacher Needs to Know
+ID 122 | 10.3390/educsci7010003 | How the mastery rubric for statistical literacy can generate actionable evidence about statistical and quantitative learning outcomes
+ID 123 | 10.1080/09500693.2017.1311049 | Development of evidence-based, student-learning-oriented rubrics for pre-service science teachers’ pedagogical content knowledge
+ID 124 | 10.51698/aloma.2020.38.2.69-82 | RubricApp: Adaptation and validation of a Rubric to evaluate the pedagogical value of Mobile Educational Applications; [RubricApp: Adaptación y Validación de una rúbrica para la Evaluación de Valor Pedagógico de las aplicaciones educativas móviles]
+ID 126 | 10.1080/07294360.2016.1177000 | Demystifying the rubric: a five-step pedagogy to improve student understanding and utilisation of marking criteria
+ID 127 | 10.1080/0969594x.2021.1908225 | Using student-instructor co-constructed rubrics in signature assessment for business students: benefits and challenges
+ID 128 | 10.18820/2519593x/pie.v34i1.6 | Transforming taxonomies into rubrics: Using SOLO in Social Science and Inclusive Education
+ID 129 | 10.1007/978-3-031-61290-9_15 | Single-Point Rubrics: An Opportunity in Graduate Education
+ID 130 | 10.1111/eje.13088 | Rallying for Reflection: Pilot Use of Rubric to Facilitate Self-Reflection in Dental Education
+ID 131 | 10.3138/jvme-2024-0103 | Can a Simple Model Have Value Without Validation? A Study to Develop and (Attempt to) Validate a Bovine Caudal Epidural Model and Rubric
+ID 132 | 10.1108/aaouj-01-2018-0009 | Innovative assignment rubrics for ODL courses: design, implementation and impact
+ID 134 | 10.6018/analesps.603981 | Assessment rubrics, learning and academic well-being at university: a study in Neuro-physiotherapy from the study demands-resources model
+ID 135 | 10.1007/s10209-019-00686-7 | Teachers as designers of formative e-rubrics: a case study on the introduction and validation of go/no-go criteria
+ID 136 | 10.1080/10401334.2016.1146599 | The Mastery Rubric for Evidence-Based Medicine: Institutional Validation via Multidimensional Scaling
+ID 137 | 10.1080/02103702.2014.881653 | Iterative co-evaluation with a rubric of narrative texts in Primary Education / Coevaluación iterativa con rúbrica de textos narrativos en la Educación Primaria
+ID 138 | 10.18438/eblip30109 | Rubrics May Be a Useful Tool for Assessing MLIS Student Learning Experiences
+ID 139 | 10.1525/abt.2015.77.9.4 | Reconsidering the use of scoring rubrics in biology instruction
+ID 140 | 10.1080/02602938.2023.2236335 | The impact of rubrics and scripts on self-regulation, self-efficacy and performance in collaborative problem-solving tasks
+ID 141 | 10.1016/j.ece.2018.11.006 | Development and application of scoring rubrics for evaluating students’ competencies and learning outcomes in Chemical Engineering experimental courses
+ID 142 | 10.3928/01484834-20180522-08 | Writing across the curriculum: Reliability testing of a standardized rubric
+ID 143 | 10.22342/jme.v16i4.pp1137-1166 | Analytical rubrics for mathematical representation behaviour assessment: Development, validation, and cross-cultural application
+ID 144 | 10.1002/tesq.3098 | Dynamic Assessment of L2 Writing: Exploring the Potential of Rubrics as Mediation in Diagnosing Learner Emerging Abilities
+ID 145 | 10.14221/ajte.2022v47n2.2 | Engaging First Year Students in Assessment Rubrics: Three Personal Experiences
+ID 146 | 10.1177/21582440261487303 | A Course-Embedded Rubric for Statistical Modeling in Vocational Undergraduate Mathematics: Student Performance, Scoring Quality, and Instructional Implications
+ID 147 | 10.1021/acs.jchemed.4c00236 | Developing a Threshold Concept Assessment Rubric: Using the Johnstone’s Triangle Framework for Understanding Intermolecular Forces
+ID 148 | 10.1177/15345084211065977 | Development and Initial Validation of the Early Elementary Writing Rubric to Inform Instruction for Kindergarten and First-Grade Students
+ID 151 | 10.1016/j.cptl.2015.06.022 | Measuring rater judgments within learning assessments-Part 2: A mixed approach to creating rubrics
+ID 152 | 10.1353/pla.2015.0030 | Impacting information literacy learning in first-year seminars: A rubric-based evaluation
+ID 153 | 10.3390/educsci12110765 | Relationship between Students’ Perception of a Rubric for Oral Presentations and Their Academic Characteristics
+ID 156 | 10.1080/02602938.2014.998169 | The contribution of rubrics to the validity of performance assessment: a study of the conservation–restoration and design undergraduate degrees
+ID 157 | 10.1080/00131881.2020.1850207 | Australia’s National Assessment Programme rubrics: An impetus for self-assessment?
+ID 158 | 10.1097/01.nep.0000000000001320 | Preliminary Validation of a Clinical Reasoning Theory-Based Assessment Rubric: An e-Delphi Study
+ID 159 | 10.1080/01587919.2024.2383227 | Modification and evaluation of an open-source rubric guiding inclusive design
+ID 160 | 10.1187/cbe.25-11-0255 | The Conclusion Assessment Rubric (CAR): A Tool to Evaluate Students’ Ability to Make Context-Driven Claims with Appropriate Scope from Experimental Biological Evidence
+ID 161 | 10.1007/s11165-023-10123-8 | Developing an Evaluation Rubric for Planning and Assessing SSI-Based STEAM Programs in Science Classrooms
+ID 162 | 10.4438/1988-592x-re-2019-386-428 | Rubrics do not neutralize Raters’ effects: A many-faceted Rasch model estimation; [Las Rúbricas No neutralizan el Efecto de los correctores: Una estimación con el modelo de facetas múltiples de Rasch]
+ID 164 | 10.1017/s0963180115000602 | Using a Scoring Rubric to Assess the Writing of Bioethics Students
+ID 166 | 10.1080/23752696.2020.1816843 | Using rubrics to improve the assessment lifecycle: a case study
+ID 171 | 10.1007/s10212-024-00867-w | Effects of using rubrics in self-assessment with instructor feedback on pre-service teachers’ academic performance, self-regulated learning and perceptions of self-assessment
+ID 172 | 10.1186/s12909-025-08139-x | Development and psychometric evaluation of virtual consultation scoring rubric for the standardized patient
+ID 173 | 10.1097/sih.0000000000000684 | Development of a Rubric to Evaluate Implementation Quality of Simulation-Based Courses: A Consensus Study
+ID 174 | 10.1016/j.profnurs.2026.10.020 | Educating nurses to communicate with all persons: Development and psychometric exploration of the CARES communication rubric
+ID 175 | 10.1080/0047231x.2022.12290582 | Developing a Classroom Assessment Rubric: An Example From a Research-Based Undergraduate Course
+ID 176 | 10.1080/13562517.2017.1289507 | Assessing visual literacy: a case study of developing a rubric for identifying and applying criteria to undergraduate student learning
+ID 177 | 10.1016/j.asw.2013.11.008 | Students' perceptions of rubric-referenced peer feedback on EFL writing: A longitudinal inquiry
+ID 182 | 10.1155/2023/8868820 | Development and Application of a Written Communication Rubric to Improve Baccalaureate Nursing Student Writing
+ID 183 | 10.1016/j.cedpsych.2015.11.003 | What makes rubrics effective in teacher-feedback? Transparency of learning goals is not enough
+ID 184 | 10.1007/978-981-15-1628-3_3 | Beyond Fairness and Consistency in Grading: The Role of Rubrics inHigher Education
+ID 185 | 10.1061/(asce)ei.1943-5541.0000211 | Sustainable engineering assessment using rubric-based analysis of challenge question responses
+ID 187 | 10.16920/jeet/2018/v0i0/120906 | Rubric based assessment of model making: An outcome based approach
+ID 188 | 10.51698/aloma.2020.38.2.51-58 | The power of anticipation in assessment: Mock exams and rubrics in Higher Education; [El poder de la anticipación en la evaluación: Simulacros de examen y rúbricas en la educación superior]
+ID 191 | 10.1016/j.asw.2016.06.003 | Rubrics and corrective feedback in ESL writing: A longitudinal case study of an L2 writer
+ID 192 | 10.3390/dj14080516 | Validity and Reliability of Rubrics for Assessment of Preclinical Orthodontic Practices in Dental Students
+ID 194 | 10.1080/02103702.2014.881655 | Rubrics vs. self-assessment scripts: effects on first year university students’ self-regulation and performance / Rúbricas y guiones de autoevaluación: efectos sobre la autorregulación y el rendimiento de estudiantes universitarios de primer año
+ID 195 | 10.1177/00336882241312426 | L2 Students’ Gradeless Assessment of Digital Multimodal Composing: Unlocking Multiliteracies Through Rubric-referenced Multisource Feedback
+ID 196 | 10.1007/978-981-92-1792-2_7 | Iterative Development and Validation of Rubrics for Assessing Educational Robotics Projects
+ID 197 | 10.3389/feduc.2023.1213444 | Fostering student agency and motivation: co-creation of a rubric for self-evaluation in an ungraded course
+ID 199 | 10.1080/03075079.2019.1637842 | Can a rubric do more than be transparent? Invitation as a new metaphor for assessment criteria
+ID 200 | 10.3138/jvme.2018-0016 | Development and validation of a bovine castration model and rubric
+ID 201 | 10.5688/ajpe8778 | Evaluation of a Rubric to Assess Pharmacy Student Performance in a Telehealth Simulation Exercise
+ID 203 | 10.1080/0020739x.2024.2404418 | Systematic integration of a rubric in first-year engineering calculus courses
+ID 205 | 10.24059/olj.v22i2.1386 | The impact of program-wide discussion board grading rubrics on students and faculty satisfaction
+ID 206 | 10.1186/s40468-015-0013-5 | Rubrics in the classroom: do teachers really follow them?
+ID 207 | 10.1080/09500693.2013.879623 | Developing and Validating a Science Notebook Rubric for Fifth-Grade Non-Mainstream Students
+ID 208 | 10.1177/00336882261456498 | Assessing pragmatic competence in ELF spoken interaction: Analytic rubrics for a university programme
+ID 210 | 10.1007/s11251-026-09821-3 | Timing matters: exploring the impact of pre- and post-draft rubrics on students’ written assignments
+ID 211 | 10.1080/18366503.2020.1810602 | Does excluding students from co-creation of rubrics affect their academic achievement in the associated authentic assessment task?
+ID 212 | 10.5281/zenodo.14260933 | BEYOND “JUST PLAY WITH IT!”: A RUBRIC TO HELP TEACHERS DESIGN JUPYTER NOTEBOOKS FOR INSTRUCTIONAL EFFICIENCY
+ID 213 | 10.1080/13636820.2019.1688854 | Using a rubric to grasp intercultural competence development in vocational education
+ID 215 | 10.1177/02557614231192189 | The development of formative assessment rubrics for enhancing students’ performance on Thai percussion instruments
+ID 216 | 10.1080/00131881.2024.2304542 | How might rubric-based observations better support teacher learning and development?
+ID 217 | 10.1021/ed101111g | Development and application of a scoring rubric for evaluating students' experimental skills in organic chemistry: An instructional guide for teaching assistants
+ID 219 | 10.1080/18117295.2025.2585734 | Developing a Rubric For Measuring the Quality of Teachers’ Digital-TSPCK as Expressed in their Self-build Asynchronous Instructional Videos
+ID 220 | 10.1109/aseezone1.2014.6820686 | Using the EPSA rubric to evaluate student work on ethics case studies in a Professional Issues course
+ID 221 | 10.3138/jvme.1117-158r1 | Development andvalidation of a canine castration model and rubric
+ID 223 | 10.1097/01.nep.0000000000000436 | Psychometric evaluation of a rubric to assess basic performance during simulation in nursing
+ID 224 | 10.1163/23641177-bja10080 | Using Rubrics to Enhance Accuracy of Peer Assessment and Self-Judgment in Biology Learning
+ID 225 | 10.1187/cbe.18-01-0007 | The graph rubric: Development of a teaching, learning, and research tool
+ID 227 | 10.1080/87567555.2025.2571619 | Quick Fix: Using a Self-Assessment Participation Rubric to Support Classroom Engagement
+ID 228 | 10.1177/1053451219842237 | Developing a Rubric for Evaluating Reading Applications for Learners With Reading Difficulties
+ID 229 | 10.1109/te.2023.3329761 | Design Principles for Using Rubrics in Engineering Mathematics
+ID 230 | 10.1016/j.nepr.2020.102851 | Writing exceptional (specific, student and criterion-focused) rubrics for nursing studies
+ID 231 | 10.21061/jte.v26i2.a.2 | Who is doing the engineering, the student or the teacher? The development and use of a rubric to categorize level of design for the elementary classroom
+ID 233 | 10.1080/01639269.2015.996481 | The Application of Reliability and Validity Measures to Assess the Effectiveness of an Undergraduate Citation Rubric
+ID 234 | 10.5811/westjem.2019.11.44263 | Does the Medium Matter? Evaluating the Depth of Reflective Writing by Medical Students on Social Media Compared to the Traditional Private Essay Using the REFLECT Rubric
+ID 242 | 10.1007/s11409-022-09302-1 | Rubrics enhance accuracy and reduce cognitive load in self-assessment
+ID 243 | 10.1080/02602938.2019.1614523 | A plan for the co-construction and collaborative use of rubrics for student learning
+ID 244 | 10.1007/s10639-022-11113-5 | Rubric-based formative assessment to support students’ learning of organic chemistry in the selected secondary schools in Rwanda: A technology-based learning
+ID 245 | 10.4324/9781003333777-37 | MEASURING STUDENT LEARNING IN A COLLEGE-LEVEL PUBLIC SPEAKING CLASS: The Development and Evolution of a Rubric
+ID 246 | 10.1080/10668926.2014.899526 | Computer-assisted rubric evaluation: Enhancing outcomes and assessment quality
+ID 247 | 10.4018/978-1-7998-7653-3.ch010 | Rubrics as tools for effective assessment of student learning and program quality
+ID 248 | 10.1037/xap0000434 | Unraveling the Effects of Rubrics and Exemplars on Student Writing Performance
+ID 250 | 10.1016/j.stueduc.2018.06.001 | Rubrics for developing students’ professional judgement: A study of sustainable assessment in arts education
+ID 251 | 10.2308/iace-51261 | Using rubrics to assess accounting learning goal achievement
+ID 253 | 10.3390/educsci16091533 | Co-Constructing Rubrics with Multilingual Writers: Inclusive Approaches to Formative Assessment in L2 Classrooms
+ID 254 | 10.4018/978-1-6684-8213-1.ch007 | On the use of rubrics to evaluate online English for specific purposes learners: Comparing teachers' and students' self-perceptions
+ID 256 | 10.1007/s11409-026-09499-5 | Correction: The role of performance level descriptions for the effects of rubrics on self-assessment accuracy and performance
+ID 257 | 10.1080/87567555.2025.2479144 | Do Rubrics Kill Creativity? Rethinking Assessment Practices in College Teaching
+ID 258 | 10.1007/978-3-031-48667-8_7 | An Assessment Rubric for Future Teachers’ Ability to Design Experiments
+ID 259 | 10.1080/07294360.2020.1795811 | Using a criterion-referenced rubric to enhance student learning: a case study in a critical thinking and writing module
+ID 260 | 10.3390/soc8020034 | Scaffolding rubrics to improve student writing: Preliminary results of using rubrics in a sociology program to enhance learning and mechanical writing skills
+ID 262 | 10.1177/0020720916659501 | Assessing oral presentation skills in Electrical Engineering: Developing a valid and reliable rubric
+ID 263 | 10.1016/j.ajpe.2023.100060 | Assessing Student Performance Using a Novel Rubric Based on the Dreyfus Model of Skill Acquisition
+ID 265 | 10.4324/9781003360254-9 | Formative and summative assessment rubrics for a UK postgraduate taught education studies module
+ID 267 | 10.1353/pla.2016.0043 | Using rubrics to assess learning in course-integrated library instruction
+ID 268 | 10.1016/j.lindif.2025.102842 | Enhancing metacomprehension accuracy and regulation decisions in writing from multiple texts: The role of rubrics
+ID 270 | 10.4018/978-1-6684-6086-3.ch009 | Facilitating programme-level assessment working teams to develop shared rubrics across a UG and PG programme portfolio in business education
+ID 271 | 10.4018/978-1-7998-4784-7.ch013 | Tools and rubrics for assessment of learning outcomes
+ID 272 | 10.1016/j.nepr.2021.102992 | Development of the Simulation-Positive Learning Evaluation (SIM-PLE) rubric for use in medical-surgical nursing high fidelity simulations
+ID 273 | 10.1007/978-3-030-97719-1_8 | Formative Assessment Model Using an Analytical Rubric for Written Tasks
+ID 275 | 10.1002/jdd.12745 | Effects of active engagement and spaced retrieval practice on knowledge and application of a self-assessment rubric
+ID 277 | 10.1016/j.nepr.2019.05.016 | Psychometric properties of the virtual patient version of the Lasater Clinical Judgment Rubric
+ID 279 | 10.4103/jehp.jehp_1016_23 | Reliability of rubrics in the assessment of clinical oral presentation: A prospective controlled study
+ID 280 | 10.1080/13561820.2022.2138287 | Assessing students interprofessional competence using a Swedish version of the Interprofessional Collaborator Assessment Rubric
+ID 282 | 10.4324/9780429022081 | Assessment Rubrics Decoded: An Educator's Guide
+ID 283 | 10.1002/9781119852865.ch9 | Assignments and Rubrics
+ID 284 | 10.1186/s40468-023-00256-y | The effects of using analytical rubrics in peer and self-assessment on EFL students’ writing proficiency: a Vietnamese contextual study
+ID 286 | 10.4324/9781003285991-15 | Project- Based Assessments: Tasks and Rubrics
+ID 287 | 10.1039/d6rp00109b | Chemistry as a discipline of practice: rubrics to assess and provide feedback on the practice of scientific investigation
+ID 288 | 10.1016/j.nedt.2014.12.009 | Nursing students' experiences with the use of authentic assessment rubric and case approach in the clinical laboratories
+ID 289 | 10.1080/14623943.2017.1295931 | Improving the quality of assessment by using a community of practice to explore the optimal construction of assessment rubrics
+ID 290 | 10.15766/mep_2374-8265.11184 | SBAR-LA: SBAR Brief Assessment Rubric for Learner Assessment
+ID 291 | 10.1177/00220574211032587 | Designing Performance Metrics and Rubrics to Assess Student Outcome Attainment in Engineering Project Design Course
+ID 292 | 10.1016/j.ecns.2023.101498 | Enhancing Simulation Preparation: Presimulation Role Rubrics and Expert Modeling Videos
+ID 293 | 10.5038/1936-4660.16.1.1431 | Focused on Pedagogy: QR Grading Rubrics for Written Arguments
+ID 294 | 10.6209/jories.202409_69(3).0001 | Competency-Based Rubrics for Effective Talent Selection in College Recruitment
+ID 295 | 10.1016/j.cptl.2017.07.001 | Comparison of electronic versus paper rubrics to assess patient counseling experiences in a skills-based lab course
+ID 297 | 10.1016/j.teln.2026.06.011 | Development and content validation of a comprehensive nursing care assessment rubric (CNAR) in simulation
+ID 300 | 10.1111/bjet.12304 | Analytical rubrics in higher education: A repository of empirical data
+ID 302 | 10.3928/01484834-20180815-06 | A standardized clinical performance grading rubric: Reliability assessment
+ID 303 | 10.1007/978-3-319-23347-5_4 | Rubrics and Exemplars in Writing Assessment
+ID 304 | 10.4018/978-1-6684-6086-3 | Improving Learning Through Assessment Rubrics: Student Awareness of What and How They Learn
+ID 306 | 10.22201/fm.20075057e.2024.52.24588 | Proposal of rubrics for evaluating doctoral candidacy; [Propuesta de rúbricas para evaluar el examen de candidatura al grado de doctor]
+ID 307 | 10.1016/j.clinthera.2018.06.013 | Emergency Medicine Resident Self-assessment of Clinical Teaching Compared to Student Evaluation Using a Previously Validated Rubric
+ID 308 | 10.1177/0092055x231170618 | Doing Sociology, Learning Objectives, and Developing Rubrics for Undergraduate Research Methods
+ID 309 | 10.1007/9789463002059_002 | ASSESSING EFL COLLEGE INSTRUCTORS’ PERFORMANCE WITH DIGITAL RUBRICS
+ID 311 | 10.2146/ajhp150940 | Development of a direct observation of procedural skills rubric for fourth-year pharmacy students in ambulatory care rotations
+ID 312 | 10.1177/1052562913511437 | The Use of Rubrics in Benchmarking and Assessing Employability Skills
+ID 314 | 10.1080/01676830.2018.1437754 | The Ophthalmology Surgical Competency Assessment Rubric (OSCAR) for anterior approach ptosis surgery
+ID 315 | 10.1186/s40468-025-00397-2 | Exploring self-assessment in EFL academic writing: a study of undergraduate Saudi students utilizing a rubric
+ID 316 | 10.1186/s12909-022-03651-w | Students’ perceptions, engagement and satisfaction with the use of an e-rubric for the assessment of manual skills in physiotherapy
+ID 318 | 10.7899/jce-18-9 | Development of a student grading rubric and testing for interrater agreement in a doctor of chiropractic competency program
+ID 320 | 10.3138/cjpe.31128 | Using rubrics for an evaluation: A national research council pilot
+ID 321 | 10.1016/j.asw.2022.100609 | Validating a rubric for assessing integrated writing in an EAP context
+ID 323 | 10.1039/d2rp00184e | Generalized rubric for level of explanation sophistication for nucleophiles in organic chemistry reaction mechanisms†
+ID 324 | 10.1097/iop.0000000000001741 | The Ophthalmology Surgical Competency Assessment Rubric for External Dacryocystorhinostomy Surgery
+ID 325 | 10.3390/educsci15121610 | Delphi Validation of a Rubric for IkasLab Spaces for Active and Global Learning
+ID 326 | 10.1080/10872981.2025.2479962 | Reliability and validity of simulation-based Electrocardiogram assessment rubrics for cardiac life support skills among medical students using generalizability theory
+ID 327 | 10.24507/icicel.17.08.927 | DATA UNIFICATION UTILIZING E-RUBRIC FOR LEARNER ASSESSMENT ON E-LEARNING WITH OBE APPROACH
+ID 328 | 10.1111/jade.12154 | Evaluating Students’ Performance in Responding to Art: The Development and Validation of an Art Criticism Assessment Rubric
+ID 329 | 10.1080/0969594x.2025.2486947 | Using rubrics for formative purposes: identifying factors that may affect the success of rubric implementations
+ID 331 | 10.3138/jvme-2024-0111 | Development and Validation of a Bovine Coccygeal Venipuncture Model and Rubric
+ID 332 | 10.1111/eje.70364 | Validity and Reliability of Analytic Rubrics for Real-Patient Clinical Assessment in Dentistry: A Comparison With Traditional Forms
+ID 333 | 10.1016/j.wombi.2014.06.003 | The development of a rubric for peer assessment of individual teamwork skills in undergraduate midwifery students
+ID 335 | 10.1016/j.ijosm.2022.12.003 | Evaluating the impact of a curriculum intervention using an assessment rubric for communication skill development of osteopathy students
+ID 337 | 10.1007/s11423-019-09664-5 | Asynchronous discussion forum design to support cognition: effects of rubrics and instructor prompts on learner’s critical thinking, achievement, and satisfaction
+ID 338 | 10.12738/estp.2017.2.0321 | A comparison of rubrics and graded category rating scales with various methods regarding raters’ reliability
+ID 340 | 10.30476/jamp.2021.91010.1428 | The Applied Weighted Slide Metric (AWSM) Tool: Creation of a Standard Slide Design Rubric
+ID 342 | 10.15766/mep_2374-8265.11290 | A Scoring Rubric for the Knowledge Section of the Systems Quality Improvement Training and Assessment Tool
+ID 344 | 10.1097/njh.0000000000000772 | An End-of-Life Communication Performance Rubric: Reliability Assessment
+ID 345 | 10.1080/0969594x.2016.1245651 | A rubric to track the development of secondary pre-service and novice teachers’ summative assessment literacy
+ID 347 | 10.1007/s43545-026-01575-6 | Unfolding the mindset: navigating the design thinking mindset through a rubric
+ID 348 | 10.1080/10899995.2019.1625997 | Writing skills development in an engineering geology course through practice and feedback on report submissions using a rubric
+ID 349 | 10.1111/1750-3841.17044 | Validation of rubric-based evaluation for bachelor's theses in a food science and technology degree
+ID 350 | 10.4018/ijicte.2018100104 | Computer assisted evaluation using rubrics for reduction of errors and inter and intra examiner heterogeneity
+ID 351 | 10.1177/1077695816648866 | Assessing creativity: Creating a rubric to effectively evaluate mediated digital portfolios
+ID 352 | 10.1080/02602938.2025.2585089 | How the order of performance levels influences rubric engagement and task performance in digital environments?
+ID 353 | 10.3390/a18100612 | Evaluating Google Gemini’s Capability to Generate NBME-Standard Pharmacology Questions Using a 16-Criterion NBME Rubric
+ID 354 | 10.1016/j.xjep.2023.100631 | Validity evidence for the use of a single-point rubric to support interprofessional teaching and learning
+ID 355 | 10.46542/pe.2021.211.674678 | Developing a rubric for the assessment of student performance in compounding and dispensing practical
+ID 358 | 10.1080/02602938.2016.1261993 | Using rubrics in student self-assessment: student perceptions in the English as a foreign language writing context
+ID 359 | 10.4018/978-1-6684-6086-3.ch003 | Fostering entrepreneurship education by improving assessment rubrics for entrepreneurship competence
+ID 360 | 10.1016/j.ecns.2019.04.002 | Development and Reliability Testing of the Sweeney-Clark Simulation Evaluation Rubric©
+ID 365 | 10.3390/su11040969 | Towards a Rubric for Stimulating and Evaluating Sustainable Learning
+ID 366 | 10.1002/j.0022-0337.2015.79.12.tb06042.x | Use of an Analytical Grading Rubric for Self-Assessment: A Pilot Study for a Periodontal Oral Competency Examination in Predoctoral Dental Education
+ID 367 | 10.4324/9781003637967 | Introduction to Rubrics: An Assessment Tool to Save Grading Time, Convey Effective Feedback, and Promote Student Learning, Third Edition
+ID 368 | 10.1016/j.heliyon.2023.e15768 | An initial reliability analysis of a patient counseling rubric to objectively measure student pharmacist performance
+ID 369 | 10.1111/jcal.12525 | Video-enhanced or textual rubrics: Does the Viewbrics' formative assessment methodology support the mastery of complex (21st century) skills?
+ID 370 | 10.1080/0047231x.2021.12290515 | Measuring Data Skills in Undergraduate Student Work: Development of a Scoring Rubric
+ID 371 | 10.22342/jme.v16i2.pp559-580 | A SOLO Taxonomy-based rubric for assessing conceptual understanding in applied calculus
+ID 372 | 10.5958/0974-083x.2025.00017.4 | Introduction of Analytic Rubrics for Assessing Short Answer Questions in Forensic Medicine & Toxicology for Phase III part-1 Medical Students
+ID 373 | 10.7275/hk9e-8d82 | Feedback is a gift: Do Video-enhanced rubrics result in providing better peer feedback than textual rubrics?
+ID 374 | 10.1007/s11251-017-9416-2 | Effects of a rubric for mathematical reasoning on teaching and learning in primary school
+ID 375 | 10.1186/s40594-020-00208-5 | Rubrics to assess critical thinking and information processing in undergraduate STEM courses
+ID 376 | 10.1016/j.nedt.2023.105769 | Lasater clinical judgment rubric reliability for scoring clinical judgment after observing asynchronous simulation and feasibility/usability with learners
+ID 377 | 10.4018/978-1-6684-5332-2.ch005 | The use of rubrics to facilitate critical thinking
+ID 378 | 10.1016/j.ijedro.2021.100031 | Examining the impact of self-assessment with the use of rubrics on primary school students’ performance
+ID 379 | 10.1353/pla.2025.a971027 | Gains and Gaps in OER: Using Rubrics to Assess the Impact of OER on Writing and Information Literacy Skills in the Literature Classroom
+ID 380 | 10.1016/j.asw.2016.06.001 | Development and initial argument-based validation of a scoring rubric used in the assessment of L2 writing electronic portfolios
+ID 381 | 10.1016/j.asw.2016.05.002 | Student-generated scoring rubrics: Examining their formative value for improving ESL students' writing performance
+ID 386 | 10.1016/j.nedt.2011.04.007 | Using the analytic rubric as an evaluation tool in nursing education: The positive and the negative
+ID 389 | 10.1177/1525822x07313838 | The educational reform rating rubric: Example of a new tool for evaluating complex school reform initiative
+ID 392 | 10.1108/00907320610640752 | Using rubrics to assess information literacy
+ID 395 | 10.1039/c2rp00023g | Measuring beyond content: A rubric bank for assessing skills in authentic research assignments in the sciences
+ID 396 | 10.4018/978-1-60566-667-9.ch008 | Effects of assessment results on a writing and thinking rubric
+ID 399 | 10.1016/j.ece.2010.05.002 | The use of co-operative work and rubrics to develop competences
+ID 400 | 10.1016/j.edurev.2013.01.002 | The use of scoring rubrics for formative assessment purposes revisited: A review
+ID 401 | 10.1080/02602930500187055 | Application of ICT and rubrics to the assessment process where professional judgement is involved: The features of an e-marking tool
+ID 402 | 10.1177/0022429409333405 | Measurement of Instrumental and Vocal Undergraduate Performance Juries Using a Multidimensional Assessment Rubric
+ID 403 | 10.1080/02602938.2011.596923 | A Mastery Rubric for the design and evaluation of an institutional curriculum in the responsible conduct of research
+ID 404 | 10.5688/aj710463 | A rubric to assess critical literature evaluation skills
+ID 405 | 10.1016/j.stueduc.2013.04.001 | Rubrics vs. self-assessment scripts effect on self-regulation, performance and self-efficacy in pre-service teachers
+ID 409 | 10.3233/efi-130935 | Individualised marks for group work: Embedding an ePortfolio criterion in a Criterion Referenced Assessment (CRA) rubric for group-work assessment
+ID 411 | 10.1504/ijmie.2012.064324 | Examining the relationship between rubric assessment tools and enhancement of student learning
+ID 415 | 10.1152/advan.00030.2007 | Student perceptions and use of an assessment rubric for a group concept map in physiology
+ID 416 | 10.1662/0002-7685(2007)69[211:arfaas]2.0.co;2 | A rubric for assessing a student's ability to use the light microscope
+ID 417 | 10.1080/19411240802060967 | Developing and using rubrics in occupational therapy
+ID 418 | 10.1007/s12351-009-0047-5 | Enriched assessment rubrics: A new medium for enabling teachers to easily assess student's performance when participating in complex interactive learning scenarios
+ID 419 | 10.1002/9781405198431.wbeal1045.pub2 | Rating Scales and Rubrics in Language Assessment
+ID 423 | 10.1108/09684881111107771 | Design and development of rubrics to improve assessment outcomes: A pilot study in a Master's level business program in India
+ID 424 | 10.1080/07380560802157899 | A rubric for self-assessment of essential technology conditions in schools
+ID 425 | 10.1080/08841233.2012.705240 | Rubrics as a Tool for Learning and Assessment: What Do Baccalaureate Students Think?
+ID 427 | 10.1007/s10805-011-9146-z | The Health Professional Ethics Rubric: Practical Assessment in Ethics Education for Health Professional Schools
+ID 428 | 10.1177/0027432111432524 | Understanding and Developing Rubrics for Music Performance Assessment
+ID 430 | 10.1111/j.1467-8535.2012.01337.x | Multimodal assessment of and for learning: A theory-driven design rubric
+ID 431 | 10.5480/1536-5026-34.2.122 | Simulation evaluation using a modified lasater clinical judgment rubric
+ID 433 | 10.1080/02602930902862859 | A review of rubric use in higher education
+ID 434 | 10.1097/acm.0b013e31823b55fa | Fostering and evaluating reflective capacity in medical education: Developing the REFLECT rubric for assessing reflective writing
+ID 435 | 10.1080/02602930903540991 | Development of a 'universal' rubric for assessing undergraduates' scientific reasoning skills using scientific writing
+ID 436 | 10.1177/105345129803400203 | Rubrics and Their Use in Inclusive Science
+ID 437 | 10.1080/00986280902739305 | Developing a Rubric to Assess Student Learning Outcomes Using a Class Assignment
+ID 438 | 10.1080/13803610512331383529 | Critical Thinking in Preservice Teachers: A Rubric for Evaluating Argumentation and Statistical Reasoning
+ID 439 | 10.1002/j.0022-0337.2011.75.9.tb05160.x | Rubrics 101: A primer for rubric development in dental education
+ID 442 | 10.5054/tj.2011.244132 | Developing Detailed Rubrics for Assessing Critique Writing: Impact on EFL University Students' Performance and Attitudes
+ID 445 | 10.17723/aarc.73.2.72176h742v20l115 | Undergraduates in the archives: Using an assessment rubric to measure learning
+ID 446 | 10.1080/08832323.2010.512319 | Assessing Higher Level Learning: Developing Rubrics for Case Analysis
+ID 447 | 10.1016/j.nepr.2008.10.015 | Rubrics for clinical evaluation: Objectifying the subjective experience
+ID 451 | 10.4018/978-1-60566-667-9.ch002 | A critical thinking rubric as the basis of assessment and curriculum
+ID 452 | 10.1353/pla.2008.0000 | Learning outcomes, portfolios, and rubrics, oh my! Authentic assessment of an information literacy program
+ID 453 | 10.1016/j.asw.2009.04.001 | Evaluating the reliability of a detailed analytic scoring rubric for foreign language writing
+ID 454 | 10.1007/s10755-006-9012-x | Oral communication skills in higher education: Using a performance-based evaluation rubric to assess communication skills
+ID 455 | 10.1186/1472-6920-9-19 | Interrater reliability of the mind map assessment rubric in a cohort of medical students
+ID 456 | 10.1007/s10956-009-9188-9 | Development and application of a rubric for evaluating students' performance on Newton's laws of motion
+ID 457 | 10.1353/pla.2003.0078 | Assessment with rubrics: An efficient and objective means of assessing student outcomes in an information resources class
+ID 458 | 10.1080/15236803.2006.12001437 | Integrating Writing and Research Skills: Development and Testing of a Rubric to Measure Student Outcomes
+ID 459 | 10.1152/advan.00066.2004 | Using student feedback to construct an assessment rubric for a concept map in physiology
+ID 461 | 10.3167/latiss.2016.090104 | Assessment rubrics Thinking inside the boxes
+ID 462 | 10.7899/1042-5055-26.1.24 | Empowering Student Learning Through Rubric-Referenced Self-Assessment
+ID 464 | 10.1353/csd.2006.0033 | Introduction to rubrics: An assessment tool to save grading time, convey effective feedback and promote student learning
+ID 465 | 10.1111/j.1541-4329.2006.00011.x | Review of Introduction to Rubrics: An Assessment Tool To Save Grading Time, Convey Effective Feedback and Promote Student Learning
+ID 466 | 10.18623/rvd.v22.n7.4037 | DEVELOPING AND VALIDATING TWO TRANSLATION RUBRICS TO GUIDE STUDENT SELF-AND PEER ASSESSMENT
+ID 468 | 10.1177/23821205221081813 | Assessing a Capstone Research Project in Medical Training: Examiner Consistency Using Generic Versus Domain-Specific Rubrics
+ID 479 | 10.4103/jiaphd.jiaphd_76_22 | Faculty experience and reliability of assessing narrative reports using rubrics: Report from a dental school in India
+ID 485 | 10.1108/ijced-10-2015-0003 | Cultural ecology and isomorphism applied to educational planning in China's Inner Mongolia A new rubric
+ID 487 | 10.24926/iip.v15i4.5733 | Comparison of Pharmacy Learner Self-Reflection and Preceptor Evaluations Using a Single-Point Rubric during Experiential Rotations
+ID 490 | 10.1093/acamed/wvag324 | Developing and evaluating a rubric to assess medical students' analytic thinking and predict academic risk
