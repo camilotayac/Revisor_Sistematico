@@ -37,8 +37,10 @@ Orquestador principal del proyecto. Su única función es leer `estado.json` y d
   - Marca duplicados en `data/papers.csv` (DOI, PMID y título normalizado) y genera `data/selected.csv`.
 - `criterios-elegibilidad` → `skills/criterios-elegibilidad/SKILL.md`
   - Define criterios `I1..` y `E1..` con preguntas de opción múltiple apoyadas en el perfil real de `data/selected.csv`.
+- `calibracion-cribado` → `skills/calibracion-cribado/SKILL.md`
+  - Calcula muestra aleatoria `n`, guía revisión ciega humano-IA (`data/calibracion_tyr.csv`) y mide acuerdo (`%` y kappa de Cohen).
 - `cribado-titulo-resumen` → `skills/cribado-titulo-resumen/SKILL.md`
-  - Apoya el cribado por título y resumen en `data/selected.csv` con criterios aprobados, dejando la decisión final al investigador.
+  - Con la calibración aprobada, criba los `N - n` artículos restantes en `data/selected.csv` marcando dudas para revisión humana.
 - `exportar-excel` → `skills/exportar-excel/SKILL.md`
   - Exporta `data/*.csv` y los conteos de `estado.json` al `.xlsx` formateado usando `templates/revision_template.xlsx`.
 - *(Se irán agregando nuevas entradas aquí a medida que se creen más skills en `skills/`.)*

@@ -159,8 +159,19 @@
     "E5: Enfoque puramente automatizado con IA/LLM/ChatGPT sin aporte pedagógico o validación humana de la rúbrica.",
     "E6: Información insuficiente / sin resumen (marcar para revisión manual)."
   ],
+  "calibracion": {
+    "poblacion_N": 900,
+    "muestra_n": 87,
+    "confianza": 0.95,
+    "z": 1.96,
+    "margen_error": 0.10,
+    "seed": 42,
+    "protocolo": "a ciegas (investigador primero, luego comparación con IA)",
+    "archivo": "example/data/calibracion_tyr.csv",
+    "evaluados": 0
+  },
   "pendientes": [
-    "Confirmar aprobación final de criterios I1-I4 y E1-E6",
-    "Iniciar cribado-titulo-resumen sobre los 900 artículos únicos (empezando por el primer lote de 10-25)"
+    "Completar revisión a ciegas de los 87 artículos aleatorios en example/data/calibracion_tyr.csv",
+    "Medir % de acuerdo y kappa de Cohen antes de cribar los 813 artículos restantes"
   ]
 }

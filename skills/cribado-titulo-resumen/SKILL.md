@@ -18,6 +18,9 @@ description: Apoya al investigador en el cribado por título y resumen de data/s
 - Verificar si `estado.json` ya tiene definidos `criterios_inclusion` y `criterios_exclusion`.
 - Si **no están definidos**:
   - Detenerse y llamar a `skills/criterios-elegibilidad/SKILL.md` para definirlos y aprobarlos con el investigador.
+- Verificar si `skills/calibracion-cribado/SKILL.md` ya se completó (`data/calibracion_tyr.csv` revisado y acuerdo aprobado).
+- Si **no se ha calibrado todavía**:
+  - Detenerse y llamar a `skills/calibracion-cribado/SKILL.md` para realizar la revisión a ciegas sobre la muestra aleatoria `n`.
 - Consultar `documentation/md/bmj.n71.full/bmj.n71.full.md` si se requiere verificar el registro PRISMA 2020 de exclusiones.
 
 ## Pasos
