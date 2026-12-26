@@ -1,0 +1,28 @@
+{
+  "pdf": "/home/antigravity/camilotayac/Revisor_Sistematico/documentation/pdf/bmj.n71.full.pdf",
+  "stem": "bmj.n71.full",
+  "output_dir": "/home/antigravity/camilotayac/Revisor_Sistematico/documentation/md/bmj.n71.full/.tmp_bmj.n71.full",
+  "md_file": "/home/antigravity/camilotayac/Revisor_Sistematico/documentation/md/bmj.n71.full/bmj.n71.full.md",
+  "content_list_file": "/home/antigravity/camilotayac/Revisor_Sistematico/documentation/md/bmj.n71.full/.tmp_bmj.n71.full/bmj.n71.full/txt/bmj.n71.full_content_list.json",
+  "elapsed_sec": 197.76,
+  "backend": "pipeline",
+  "parse_method": "txt",
+  "formula": false,
+  "table": true,
+  "language": "en",
+  "converted_at": "2026-12-26T15:46:55.739017",
+  "status": "ok",
+  "density_anomaly_detected": true,
+  "density_anomaly_pages": [
+    2,
+    7
+  ],
+  "integrity_report": {
+    "display_math_blocks": 0,
+    "inline_math_equations": 1,
+    "gfm_tables": 0,
+    "auto_sanitizations": 2,
+    "status": "REPAIRED"
+  },
+  "confidence_report": "/home/antigravity/camilotayac/Revisor_Sistematico/documentation/md/bmj.n71.full/.tmp_bmj.n71.full/bmj.n71.full/txt/bmj.n71.full_confidence.json"
+}
