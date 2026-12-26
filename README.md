@@ -25,5 +25,6 @@ Repositorio para realizar revisiones sistemáticas de literatura apoyadas en la 
 - `main.md` — Orquestador principal: lee `estado.json` y dirige el proceso a la skill correspondiente.
 - `skills/` — Skills locales del proyecto (una carpeta por skill).
 - `documentation/` — Guías metodológicas de referencia (`pdf/` para originales y `md/` para lectura en Markdown).
+- `templates/` — Plantillas limpias reutilizables (como `revision_template.xlsx`).
 - `example/` — Ejemplo práctico de revisión (`estado.json`, `terminos_busqueda.md` y `formulas/`).
 - `estado.json` — Archivo de estado para retomar una revisión donde quedó (se crea al iniciar cada proyecto).

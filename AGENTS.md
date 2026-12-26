@@ -13,6 +13,7 @@ Todo lo que se cree en este proyecto vive dentro de este repositorio (`camilotay
 - `documentation/` — Guías y documentos de referencia (ej. PRISMA), divididos en:
   - `documentation/pdf/` — Archivos PDF originales.
   - `documentation/md/` — Versiones en Markdown de los PDFs.
+- `templates/` — Plantillas limpias reutilizables (ej. `revision_template.xlsx`).
 - `estado.json` — Archivo de estado que indica qué se investiga, en qué paso va la revisión y qué decisiones tomó el investigador.
 
 ## Lectura de documentación

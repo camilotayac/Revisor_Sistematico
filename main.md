@@ -25,6 +25,12 @@ Orquestador principal del proyecto. Su única función es leer `estado.json` y d
     - `skills/formula-google-scholar/SKILL.md`
     - `skills/formula-eric/SKILL.md`
     - `skills/formula-ebsco/SKILL.md`
+- `seguimiento-excel` → `skills/seguimiento-excel/SKILL.md`
+  - Crea una copia limpia de `templates/revision_template.xlsx` para la revisión actual.
+- `unificar-bases` → `skills/unificar-bases/SKILL.md`
+  - Importa y estandariza las exportaciones crudas hacia la hoja `Papers`.
+- `deduplicar-articulos` → `skills/deduplicar-articulos/SKILL.md`
+  - Marca duplicados en `Papers` (DOI, PMID y título normalizado) y prepara `Selected`.
 - *(Se irán agregando nuevas entradas aquí a medida que se creen más skills en `skills/`.)*
 
 ## Regla de enrutamiento
